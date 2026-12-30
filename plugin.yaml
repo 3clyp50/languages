@@ -1,6 +1,6 @@
 name: interface_language
 title: Interface Language
-description: Use Agent Zero in your own language. Italian is included, and adding another language takes two files.
+description: Use Agent Zero in your own language, with 42 translations to choose from.
 version: 1.0.0
 settings_sections:
   - agent

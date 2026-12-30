@@ -148,10 +148,8 @@ def source_keys(root: Path, ns: str) -> set[str]:
 def load(language: str) -> dict[str, dict[str, str]]:
     """The dictionaries are JavaScript modules holding plain JSON: export default {...};"""
     dictionaries = {}
-    for name in ("core", "plugins"):
-        path = PLUGIN / "webui" / "languages" / language / f"{name}.js"
-        if path.exists():
-            dictionaries |= json.loads(path.read_text(encoding="utf-8").removeprefix("export default ").rstrip().removesuffix(";"))
+    for path in (PLUGIN / "webui" / "languages" / language).glob("*.js"):
+        dictionaries |= json.loads(path.read_text(encoding="utf-8").removeprefix("export default ").rstrip().removesuffix(";"))
     return dictionaries
 
 

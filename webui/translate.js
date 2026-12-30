@@ -1,6 +1,7 @@
 import { callJsonApi } from "/js/api.js";
 import { toastFrontendError } from "/components/notifications/notification-store.js";
-import { SOURCE, lookup, resolveLanguage } from "./lookup.js";
+import { store as settings } from "/components/settings/settings-store.js";
+import { FILES, RTL, SOURCE, lookup, resolveLanguage } from "./lookup.js";
 
 const PLUGIN = "interface_language";
 const ATTRS = ["title", "placeholder", "aria-label", "data-bs-original-title"];
@@ -23,7 +24,7 @@ let dictionaries = {};
 
 async function setLanguage(setting) {
   const next = resolveLanguage(setting, navigator.languages);
-  const files = next === SOURCE ? [] : ["core", "plugins"];
+  const files = next === SOURCE ? [] : FILES;
   try {
     const parts = await Promise.all(files.map((file) => import(`./languages/${next}/${file}.js`)));
     dictionaries = Object.assign({}, ...parts.map((part) => part.default));
@@ -32,6 +33,7 @@ async function setLanguage(setting) {
     return toastFrontendError("Could not load the interface language", "Interface Language");
   }
   language = document.documentElement.lang = next;
+  document.documentElement.dir = RTL.includes(next) ? "rtl" : "ltr";
   translateTree(document.body); // also restores English
 }
 
@@ -103,6 +105,12 @@ const observer = new MutationObserver((records) => {
   }
 });
 
+// The settings search compares English names: let it find the translated ones too.
+function translateSettingsSearch() {
+  const english = settings.getNavSearchText;
+  if (english) settings.getNavSearchText = (item) => `${english(item)} ${lookup(dictionaries, item.label, "core").toLowerCase()}`;
+}
+
 export async function start() {
   observer.observe(document.body, {
     subtree: true,
@@ -114,5 +122,6 @@ export async function start() {
   window.addEventListener("plugin-config-saved", (event) => {
     if (event.detail?.pluginName === PLUGIN) applySavedLanguage();
   });
+  translateSettingsSearch();
   await applySavedLanguage();
 }

@@ -1,0 +1,15 @@
+<!-- Arabic, Hebrew and Persian flip the page. What Agent Zero pins to the left or right swaps sides here,
+     code stays left to right, and text the user or the agent wrote follows its own language. -->
+<style>
+  [dir="rtl"] .sidebar-header-panel { left: auto; right: var(--spacing-md); direction: ltr; }
+  [dir="rtl"] .quick-actions-dropdown { direction: rtl; }
+  [dir="rtl"] :is(#time-date-container, #chat-nav-buttons) { left: var(--spacing-md); right: auto; }
+  [dir="rtl"] .right-canvas-rail { left: 100%; right: auto; border-radius: 0 8px 8px 0; }
+  [dir="rtl"] body.right-canvas-mobile-mode .right-canvas-rail { left: 0; right: auto; transform-origin: left center; }
+  [dir="rtl"] .right-canvas { border-inline: 0 1px solid var(--right-canvas-border); }
+  [dir="rtl"] .right-canvas-resize-handle { display: none; } /* it would drag the wrong way */
+  [dir="rtl"] :is(pre, code, .cm-editor, .monaco-editor, .xterm) { direction: ltr; text-align: left; }
+  [dir="rtl"] .model-preset-identity { direction: ltr; text-align: right; }
+  [dir="rtl"] :is(textarea, .message-text pre, .kvps-val, #time-date, .message-body :is(p, h1, h2, h3, h4)) { unicode-bidi: plaintext; text-align: start; }
+  [dir="rtl"] .message-body :is(li, li p, td, th) { unicode-bidi: plaintext; text-align: right; }
+</style>

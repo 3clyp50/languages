@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { LANGUAGES, lookup, resolveLanguage } from "../webui/lookup.js";
+import { FILES, LANGUAGES, lookup, resolveLanguage } from "../webui/lookup.js";
 
 test("a missing or unknown setting stays in English, auto follows the browser", () => {
   assert.equal(resolveLanguage(undefined, ["it"]), "en");
@@ -9,6 +9,15 @@ test("a missing or unknown setting stays in English, auto follows the browser", 
   assert.equal(resolveLanguage("auto", ["it-CH", "en"]), "it");
   assert.equal(resolveLanguage("auto", ["en-US", "it"]), "en");
   assert.equal(resolveLanguage("auto", ["xx"]), "en");
+  assert.equal(resolveLanguage("auto", ["xx", "it"]), "it");
+});
+
+test("auto finds the closest region and script", () => {
+  const expected = {
+    zh: "zh-CN", "zh-SG": "zh-CN", "zh-Hans-HK": "zh-CN", "zh-TW": "zh-TW", "zh-HK": "zh-TW", "zh-Hant": "zh-TW",
+    pt: "pt-BR", "pt-BR": "pt-BR", "pt-PT": "pt-PT", "pt-AO": "pt-PT", no: "nb", "nn-NO": "nb", iw: "he", tl: "fil", sr: "sr-Latn", "es-419": "es",
+  };
+  for (const [tag, code] of Object.entries(expected)) assert.equal(resolveLanguage("auto", [tag, "en"]), code, tag);
 });
 
 test("lookup goes from the plugin to core to English and fills placeholders", () => {
@@ -39,8 +48,8 @@ test("a key with one literal word does not catch whole sentences", () => {
 
 test("every translation is filled in and keeps its placeholders", async () => {
   const placeholders = (text) => [...new Set(text.match(/\{\w+\}/g))].sort().join();
-  for (const language of LANGUAGES) {
-    for (const file of ["core", "plugins"]) {
+  for (const language of Object.keys(LANGUAGES)) {
+    for (const file of FILES) {
       const { default: dictionaries } = await import(`../webui/languages/${language}/${file}.js`);
       for (const [ns, dictionary] of Object.entries(dictionaries)) {
         for (const [key, value] of Object.entries(dictionary)) {
@@ -54,8 +63,8 @@ test("every translation is filled in and keeps its placeholders", async () => {
 
 test("dictionaries stay small enough for the service worker to cache", async () => {
   const { statSync } = await import("node:fs");
-  for (const language of LANGUAGES) {
-    for (const file of ["core", "plugins"]) {
+  for (const language of Object.keys(LANGUAGES)) {
+    for (const file of FILES) {
       const { size } = statSync(new URL(`../webui/languages/${language}/${file}.js`, import.meta.url));
       assert.ok(size <= 256 * 1024, `${language}/${file}.js is ${size} bytes`);
     }

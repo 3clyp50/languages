@@ -1,6 +1,6 @@
 # Interface Language
 
-Use Agent Zero in your own language. Italian is included, and you can add others.
+Use Agent Zero in your own language. Choose from 42 translations, or add another one.
 
 ![The Agent Zero welcome screen in Italian](screenshots/welcome.webp)
 
@@ -14,6 +14,14 @@ Agent Zero stays in English until you pick another language.
 
 The choice applies to everyone who uses this Agent Zero. To go back, choose **English** or turn the plugin off and reload the page.
 
+## Languages
+
+Arabic, Bulgarian, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Serbian (Latin), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese.
+
+In Arabic, Hebrew and Persian the whole page reads from right to left. Code stays left to right.
+
+The translations were written with AI, and most have not been checked by a native speaker yet. If a word reads wrong in your language, please open an issue or a pull request.
+
 ## What changes and what doesn't
 
 Menus, buttons, settings, notifications and the bundled plugins are translated. Your messages, the agent's replies, code, file names, and the names of your chats and projects stay exactly as they are.
@@ -24,13 +32,13 @@ This only changes the interface. The agent already answers in the language you w
 
 ## Add a language
 
-You need the language's code, such as `fr` or `pt-BR`, and two files.
+You need the language's code, such as `eu` for Basque, and three files.
 
-1. Copy `webui/languages/it` to a folder with your code, for example `webui/languages/fr`.
-2. Translate the text on the right of each line in `core.js` and `plugins.js`. The English text on the left must not change.
+1. Copy `webui/languages/it` to a folder with your code, for example `webui/languages/eu`.
+2. Translate the text on the right of each line in the three files. `core.js` is Agent Zero itself, and the other two are its plugins, split by name. The English text on the left must not change.
 3. Keep words in braces, such as `{name}`, as they are. Agent Zero fills them in.
 4. Leave out a line to keep it in English.
-5. Add your code to `LANGUAGES` in `webui/lookup.js`.
+5. Add your code and the language's own name to `LANGUAGES` in `webui/lookup.js`. Add the code to `RTL` too if the language reads from right to left.
 
 Then check your work from the plugin's folder:
 
@@ -39,7 +47,7 @@ node --test tests/test_lookup.mjs
 ```
 
 ```bash
-python3 scripts/keys.py fr
+python3 scripts/keys.py eu
 ```
 
 The first command catches empty lines and lost placeholders. The second lists the text that has no translation yet, and the lines whose English text no longer exists. If the plugin is not inside an Agent Zero folder, add the path to one at the end.

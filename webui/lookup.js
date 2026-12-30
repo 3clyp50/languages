@@ -1,16 +1,75 @@
 // Dictionaries map { namespace: { english: translation } }; the namespace is "core" or a plugin name.
 // Keys may hold {name} placeholders to match text built at runtime: "Project: {name}".
 export const SOURCE = "en";
-export const LANGUAGES = ["it"]; // each has webui/languages/<code>/core.js and plugins.js
+// Each has a folder in webui/languages. pt-PT comes before pt-BR to also serve the Portuguese of Africa and Asia.
+export const LANGUAGES = {
+  ar: "العربية",
+  bg: "Български",
+  ca: "Català",
+  cs: "Čeština",
+  da: "Dansk",
+  de: "Deutsch",
+  el: "Ελληνικά",
+  es: "Español",
+  et: "Eesti",
+  fa: "فارسی",
+  fi: "Suomi",
+  fil: "Filipino",
+  fr: "Français",
+  he: "עברית",
+  hi: "हिन्दी",
+  hr: "Hrvatski",
+  hu: "Magyar",
+  id: "Bahasa Indonesia",
+  is: "Íslenska",
+  it: "Italiano",
+  ja: "日本語",
+  ko: "한국어",
+  lt: "Lietuvių",
+  lv: "Latviešu",
+  ms: "Bahasa Melayu",
+  nb: "Norsk bokmål",
+  nl: "Nederlands",
+  pl: "Polski",
+  "pt-PT": "Português (Portugal)",
+  "pt-BR": "Português (Brasil)",
+  ro: "Română",
+  ru: "Русский",
+  sk: "Slovenčina",
+  sl: "Slovenščina",
+  "sr-Latn": "Srpski (latinica)",
+  sv: "Svenska",
+  th: "ไทย",
+  tr: "Türkçe",
+  uk: "Українська",
+  vi: "Tiếng Việt",
+  "zh-CN": "简体中文",
+  "zh-TW": "繁體中文（台灣）",
+};
+export const FILES = ["core", "plugins-a-m", "plugins-n-z"]; // kept apart so that browsers can cache each one
+export const RTL = ["ar", "fa", "he"];
 
 const LETTER = /\p{L}/u;
 const PLACEHOLDER = /\{(\w+)\}/g;
 const patternCache = new WeakMap(); // dictionary -> [[regex, names, translation]]
 
-/** The language to show for a setting; "auto" follows the browser, trying pt-BR before pt. */
+// The closest language to a browser tag: same region, then same script (zh-HK reads zh-TW), then the language alone.
+function closest(tag) {
+  const wanted = new Intl.Locale(tag.replace(/^(no|nn)\b/, "nb")).maximize();
+  const same = [SOURCE, ...Object.keys(LANGUAGES)]
+    .map((code) => ({ code, locale: new Intl.Locale(code).maximize() }))
+    .filter(({ locale }) => locale.language === wanted.language);
+  const match =
+    same.find(({ locale }) => locale.script === wanted.script && locale.region === wanted.region) ??
+    same.find(({ locale }) => locale.script === wanted.script) ??
+    same[0];
+  return match?.code;
+}
+
+/** The language to show for a setting; "auto" follows the browser's list of preferred languages. */
 export function resolveLanguage(setting, preferred) {
-  const wanted = setting === "auto" ? preferred.flatMap((tag) => [tag, tag.split("-")[0]]) : [setting];
-  return wanted.find((code) => code === SOURCE || LANGUAGES.includes(code)) ?? SOURCE;
+  if (setting === "auto") return preferred.map(closest).find(Boolean) ?? SOURCE;
+  return Object.hasOwn(LANGUAGES, setting) ? setting : SOURCE;
 }
 
 // One literal word is not enough to recognise a sentence: "{n} of {total}" must not catch "a list of tools".

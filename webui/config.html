@@ -3,10 +3,9 @@
   <title>Interface Language</title>
   <script type="module">
     import { LANGUAGES } from "/plugins/interface_language/webui/lookup.js";
-    globalThis.interfaceLanguages = LANGUAGES.map((code) => {
-      const name = new Intl.DisplayNames([code], { type: "language" }).of(code);
-      return { code, label: name.charAt(0).toLocaleUpperCase(code) + name.slice(1) };
-    });
+    globalThis.interfaceLanguages = Object.entries(LANGUAGES)
+      .map(([code, label]) => ({ code, label }))
+      .sort((a, b) => a.label.localeCompare(b.label, "en"));
   </script>
 </head>
 <body>
