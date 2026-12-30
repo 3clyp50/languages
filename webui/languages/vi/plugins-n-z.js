@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Không tự động hiện lại",
     "Done": "Xong",
     "Find it": "Tìm ở đâu",
-    "Free up space with AOCleaner": "Giải phóng dung lượng với AOCleaner",
+    "Free up space with A0Cleaner": "Giải phóng dung lượng với A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Nếu Agent Zero ngoại tuyến khi đến hạn một tác vụ định kỳ, nó sẽ tự chạy khi phiên bản của bạn trực tuyến trở lại.",
     "Improved scheduled tasks": "Cải tiến tác vụ đã lên lịch",
     "New built-in plugin": "Plugin tích hợp mới",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Trang trình chiếu Có gì mới",
     "You're in control": "Bạn làm chủ",
     "Your scheduled tasks catch up after downtime": "Tác vụ đã lên lịch chạy bù sau thời gian ngừng hoạt động",
+    "before a manual cleanup. You can add custom folders.": "trước khi dọn dẹp thủ công. Bạn có thể thêm thư mục tùy chỉnh.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "trong Plugin → Tích hợp sẵn → A0Cleaner → Mở để mở màn hình plugin.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "được bật theo mặc định và chạy vào thứ Hai lúc 9 giờ sáng. Chọn nội dung cần dọn và chỉnh lịch trong trang cấu hình.",
     "{currentIndex} of {length}": "{currentIndex} trên {length}"
   },
   "_whatsapp_integration": {

@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Bir daha otomatik gösterme",
     "Done": "Bitti",
     "Find it": "Bul",
-    "Free up space with AOCleaner": "AOCleaner ile yer açın",
+    "Free up space with A0Cleaner": "A0Cleaner ile yer açın",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Yinelenen bir görevin zamanı geldiğinde Agent Zero çevrimdışıysa, örneğiniz tekrar çevrimiçi olduğunda görev otomatik olarak çalışır.",
     "Improved scheduled tasks": "Geliştirilmiş zamanlanmış görevler",
     "New built-in plugin": "Yeni yerleşik eklenti",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Yenilik slaytları",
     "You're in control": "Kontrol sizde",
     "Your scheduled tasks catch up after downtime": "Zamanlanmış görevleriniz kesintiden sonra arayı kapatır",
+    "before a manual cleanup. You can add custom folders.": "ve ardından elle temizleyin. Özel klasörler ekleyebilirsiniz.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "Konum: Eklentiler → Yerleşik → A0Cleaner → Aç. Eklenti ekranı açılır.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "varsayılan olarak açıktır ve pazartesi günleri saat 9.00'da çalışır. Yapılandırma sayfasında nelerin temizleneceğini seçin ve zamanlamayı ayarlayın.",
     "{currentIndex} of {length}": "{currentIndex} / {length}"
   },
   "_whatsapp_integration": {

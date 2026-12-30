@@ -992,7 +992,7 @@ export default {
     "Don't show automatically again": "Non mostrare più automaticamente",
     "Done": "Fatto",
     "Find it": "Trovalo",
-    "Free up space with AOCleaner": "Libera spazio con AOCleaner",
+    "Free up space with A0Cleaner": "Libera spazio con A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Se Agent Zero è offline quando è prevista un'attività ricorrente, questa viene eseguita automaticamente quando la tua istanza torna online.",
     "Improved scheduled tasks": "Attività pianificate migliorate",
     "New built-in plugin": "Nuovo plugin integrato",
@@ -1012,6 +1012,9 @@ export default {
     "What's New slides": "Slide delle novità",
     "You're in control": "Sei tu a decidere",
     "Your scheduled tasks catch up after downtime": "Le tue attività pianificate recuperano dopo un periodo di inattività",
+    "before a manual cleanup. You can add custom folders.": "prima di una pulizia manuale. Puoi aggiungere cartelle personalizzate.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "in Plugin → Integrato → A0Cleaner → Apri per aprire la schermata del plugin.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "è attiva per impostazione predefinita e parte il lunedì alle 9. Scegli cosa pulire e modifica la pianificazione nella pagina di configurazione.",
     "{currentIndex} of {length}": "{currentIndex} di {length}"
   },
   "_whatsapp_integration": {

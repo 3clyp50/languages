@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "Az A0 a segéd-LLM segítségével automatikusan összevonja a hasonló emlékeket. Idővel javítja a memória minőségét, emlékenként 2 segéd-LLM-hívással jár.",
     "A0 will automatically memorize facts from conversation history.": "Az A0 automatikusan memorizálja a tényeket a beszélgetési előzményekből.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "Az A0 minden válaszadáskor rövid, dátumozott jegyzetet készít a történtekről. Körönként kb. 1 segéd-LLM-hívással jár.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Az Agent Zero a beszélgetés kontextusa alapján automatikusan előhívja az emlékeket.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Az Agent Zero a beszélgetés kontextusa alapján automatikusan előhívja az emlékeket.",
     "All Areas": "Minden terület",
     "Area": "Terület",
     "Area:": "Terület:",

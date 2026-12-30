@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "No ho tornis a mostrar automàticament",
     "Done": "Fet",
     "Find it": "Cerca'l",
-    "Free up space with AOCleaner": "Allibereu espai amb AOCleaner",
+    "Free up space with A0Cleaner": "Allibereu espai amb A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Si Agent Zero està fora de línia quan toca una tasca recurrent, s'executa automàticament quan la instància torna a estar en línia.",
     "Improved scheduled tasks": "Tasques programades millorades",
     "New built-in plugin": "Connector integrat nou",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Diapositives de novetats",
     "You're in control": "Vós teniu el control",
     "Your scheduled tasks catch up after downtime": "Les tasques programades es posen al dia després d'una aturada",
+    "before a manual cleanup. You can add custom folders.": "abans d'una neteja manual. Podeu afegir carpetes personalitzades.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "a Connectors → Integrat → A0Cleaner → Obre per obrir la pantalla del connector.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "està activada per defecte i s'executa els dilluns a les 9:00. Trieu què neteja i ajusteu la programació a la pàgina de configuració.",
     "{currentIndex} of {length}": "{currentIndex} de {length}"
   },
   "_whatsapp_integration": {

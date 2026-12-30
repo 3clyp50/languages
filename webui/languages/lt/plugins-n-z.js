@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Daugiau automatiškai nerodyti",
     "Done": "Atlikta",
     "Find it": "Rasti",
-    "Free up space with AOCleaner": "Atlaisvinkite vietos su AOCleaner",
+    "Free up space with A0Cleaner": "Atlaisvinkite vietos su A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Jei atėjus periodinės užduoties laikui Agent Zero neveikia, ji įvykdoma automatiškai, kai egzempliorius vėl pradeda veikti.",
     "Improved scheduled tasks": "Patobulintos suplanuotos užduotys",
     "New built-in plugin": "Naujas įtaisytasis įskiepis",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Naujovių skaidrės",
     "You're in control": "Sprendžiate jūs",
     "Your scheduled tasks catch up after downtime": "Po prastovos suplanuotos užduotys įvykdomos",
+    "before a manual cleanup. You can add custom folders.": "prieš valydami rankiniu būdu. Galite pridėti savo aplankų.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "čia: Įskiepiai → Įtaisytasis → A0Cleaner → Atverti, kad atvertumėte įskiepio langą.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "įjungtas pagal numatytuosius nustatymus ir vykdomas pirmadienį 9 val. Konfigūracijos puslapyje pasirinkite, ką valyti, ir pakeiskite tvarkaraštį.",
     "{currentIndex} of {length}": "{currentIndex} iš {length}"
   },
   "_whatsapp_integration": {

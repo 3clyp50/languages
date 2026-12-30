@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Niet meer automatisch tonen",
     "Done": "Klaar",
     "Find it": "Bekijken",
-    "Free up space with AOCleaner": "Maak ruimte vrij met A0Cleaner",
+    "Free up space with A0Cleaner": "Maak ruimte vrij met A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Als Agent Zero offline is wanneer een periodieke taak moet draaien, wordt die automatisch uitgevoerd zodra je instantie weer online is.",
     "Improved scheduled tasks": "Verbeterde geplande taken",
     "New built-in plugin": "Nieuwe ingebouwde plugin",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Dia's van Wat is nieuw",
     "You're in control": "Jij hebt de controle",
     "Your scheduled tasks catch up after downtime": "Je geplande taken halen de achterstand in na uitval",
+    "before a manual cleanup. You can add custom folders.": "vóór een handmatige opschoning. Je kunt eigen mappen toevoegen.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "via Plugins → Ingebouwd → A0Cleaner → Openen om het scherm van de plugin te openen.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "staat standaard aan en draait op maandag om 9 uur. Kies op de configuratiepagina wat er wordt opgeschoond en pas het schema aan.",
     "{currentIndex} of {length}": "{currentIndex} van {length}"
   },
   "_whatsapp_integration": {

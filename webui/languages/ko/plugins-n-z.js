@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "다시 자동으로 표시 안 함",
     "Done": "완료",
     "Find it": "찾아보기",
-    "Free up space with AOCleaner": "AOCleaner로 공간 확보",
+    "Free up space with A0Cleaner": "A0Cleaner로 공간 확보",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "반복 작업 시간에 Agent Zero가 오프라인이면 인스턴스가 다시 온라인이 될 때 자동으로 실행됩니다.",
     "Improved scheduled tasks": "개선된 예약 작업",
     "New built-in plugin": "새 기본 제공 플러그인",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "새로운 기능 슬라이드",
     "You're in control": "결정은 사용자의 몫",
     "Your scheduled tasks catch up after downtime": "중단 시간이 있어도 예약 작업은 따라잡습니다",
+    "before a manual cleanup. You can add custom folders.": "후 수동으로 정리하세요. 사용자 지정 폴더도 추가할 수 있습니다.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "위치: 플러그인 → 기본 제공 → A0Cleaner → 열기. 플러그인 화면이 열립니다.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "기능은 기본으로 켜져 있으며 월요일 오전 9시에 실행됩니다. 설정 페이지에서 정리할 항목과 일정을 조정하세요.",
     "{currentIndex} of {length}": "{currentIndex}/{length}"
   },
   "_whatsapp_integration": {

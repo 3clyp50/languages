@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Να μην εμφανίζεται ξανά αυτόματα",
     "Done": "Τέλος",
     "Find it": "Βρείτε το",
-    "Free up space with AOCleaner": "Ελευθερώστε χώρο με το AOCleaner",
+    "Free up space with A0Cleaner": "Ελευθερώστε χώρο με το A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Αν το Agent Zero είναι εκτός σύνδεσης όταν πρέπει να εκτελεστεί μια επαναλαμβανόμενη εργασία, αυτή εκτελείται αυτόματα μόλις η εγκατάστασή σας επανέλθει.",
     "Improved scheduled tasks": "Βελτιωμένες προγραμματισμένες εργασίες",
     "New built-in plugin": "Νέο ενσωματωμένο πρόσθετο",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Διαφάνειες Τι νέο υπάρχει",
     "You're in control": "Εσείς έχετε τον έλεγχο",
     "Your scheduled tasks catch up after downtime": "Οι προγραμματισμένες εργασίες σας αναπληρώνονται μετά από διακοπή λειτουργίας",
+    "before a manual cleanup. You can add custom folders.": "πριν από μια χειροκίνητη εκκαθάριση. Μπορείτε να προσθέσετε δικούς σας φακέλους.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "στο Πρόσθετα → Ενσωματωμένο → A0Cleaner → Άνοιγμα για την οθόνη του προσθέτου.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "είναι ενεργή από προεπιλογή και εκτελείται τη Δευτέρα στις 9 π.μ. Επιλέξτε τι θα εκκαθαρίζεται και προσαρμόστε το πρόγραμμα στη σελίδα ρυθμίσεων.",
     "{currentIndex} of {length}": "{currentIndex} από {length}"
   },
   "_whatsapp_integration": {

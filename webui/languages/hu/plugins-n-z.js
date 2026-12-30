@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Ne jelenjen meg többé automatikusan",
     "Done": "Kész",
     "Find it": "Megkeresés",
-    "Free up space with AOCleaner": "Szabadítson fel helyet az A0Cleanerrel",
+    "Free up space with A0Cleaner": "Szabadítson fel helyet az A0Cleanerrel",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Ha az Agent Zero offline, amikor egy ismétlődő feladat esedékes, automatikusan lefut, amint a példány újra online lesz.",
     "Improved scheduled tasks": "Továbbfejlesztett ütemezett feladatok",
     "New built-in plugin": "Új beépített bővítmény",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Újdonságok diái",
     "You're in control": "Ön irányít",
     "Your scheduled tasks catch up after downtime": "Az ütemezett feladatok pótolják a leállás alatt kimaradtakat",
+    "before a manual cleanup. You can add custom folders.": "kézi tisztítás előtt. Egyéni mappákat is hozzáadhat.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "itt: Bővítmények → Beépített → A0Cleaner → Megnyitás, a bővítmény képernyőjéhez.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "alapértelmezés szerint be van kapcsolva, és hétfőn 9 órakor fut. A beállítási oldalon adja meg, mit tisztítson, és módosítsa az ütemezést.",
     "{currentIndex} of {length}": "{currentIndex} / {length}"
   },
   "_whatsapp_integration": {

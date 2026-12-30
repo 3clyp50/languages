@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 会使用辅助 LLM 自动合并相似的记忆。随着时间推移可提升记忆质量，每条记忆会增加 2 次辅助 LLM 调用。",
     "A0 will automatically memorize facts from conversation history.": "A0 会自动记忆对话记录中的事实。",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 每次回复时，都会记录一条带日期的简短笔记，说明发生了什么。每轮约增加 1 次辅助 LLM 调用。",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero 会根据对话上下文自动召回记忆。",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero 会根据对话上下文自动召回记忆。",
     "All Areas": "所有分区",
     "Area": "分区",
     "Area:": "分区：",

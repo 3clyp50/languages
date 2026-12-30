@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 automatiškai sujungs panašius prisiminimus pagalbiniu LLM. Ilgainiui pagerina atminties kokybę, kiekvienam prisiminimui prideda 2 pagalbinio LLM iškvietimus.",
     "A0 will automatically memorize facts from conversation history.": "A0 automatiškai įsimins faktus iš pokalbių istorijos.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 kaskart atsakydamas užrašys trumpą pastabą su data apie tai, kas nutiko. Kiekvienam ėjimui prideda maždaug 1 pagalbinio LLM iškvietimą.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero automatiškai prisimins prisiminimus pagal pokalbio kontekstą.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero automatiškai prisimins prisiminimus pagal pokalbio kontekstą.",
     "All Areas": "Visos sritys",
     "Area": "Sritis",
     "Area:": "Sritis:",

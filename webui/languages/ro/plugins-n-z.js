@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Nu mai afișați automat",
     "Done": "Gata",
     "Find it": "Găsiți-l",
-    "Free up space with AOCleaner": "Eliberați spațiu cu A0Cleaner",
+    "Free up space with A0Cleaner": "Eliberați spațiu cu A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Dacă Agent Zero este offline când o sarcină recurentă ajunge la termen, aceasta rulează automat când instanța revine online.",
     "Improved scheduled tasks": "Sarcini programate îmbunătățite",
     "New built-in plugin": "Plugin integrat nou",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Diapozitive cu noutăți",
     "You're in control": "Dvs. dețineți controlul",
     "Your scheduled tasks catch up after downtime": "Sarcinile programate recuperează după întreruperi",
+    "before a manual cleanup. You can add custom folders.": "înainte de o curățare manuală. Puteți adăuga dosare personalizate.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "în Pluginuri → Integrat → A0Cleaner → Deschideți pentru ecranul pluginului.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "este activată implicit și rulează lunea la ora 9. Alegeți ce se curăță și ajustați programarea în pagina de configurare.",
     "{currentIndex} of {length}": "{currentIndex} din {length}"
   },
   "_whatsapp_integration": {

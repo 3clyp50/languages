@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Більше не показувати автоматично",
     "Done": "Готово",
     "Find it": "Знайти",
-    "Free up space with AOCleaner": "Звільніть місце за допомогою AOCleaner",
+    "Free up space with A0Cleaner": "Звільніть місце за допомогою A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Якщо Agent Zero не в мережі, коли настає час періодичного завдання, воно запуститься автоматично, щойно ваш екземпляр знову буде в мережі.",
     "Improved scheduled tasks": "Покращені заплановані завдання",
     "New built-in plugin": "Новий вбудований плагін",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Слайди «Що нового»",
     "You're in control": "Усе під вашим контролем",
     "Your scheduled tasks catch up after downtime": "Ваші заплановані завдання надолужують після простою",
+    "before a manual cleanup. You can add custom folders.": "перед ручним очищенням. Можна додати власні папки.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "у розділі Плагіни → Вбудований → A0Cleaner → Відкрити, щоб відкрити екран плагіна.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "увімкнене за замовчуванням і запускається в понеділок о 9:00. На сторінці налаштувань виберіть, що очищати, і змініть розклад.",
     "{currentIndex} of {length}": "{currentIndex} з {length}"
   },
   "_whatsapp_integration": {

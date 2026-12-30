@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 automatycznie scala podobne wpisy pamięci za pomocą pomocniczego LLM. Z czasem poprawia to jakość pamięci, dodaje 2 wywołania LLM pomocniczego na wpis.",
     "A0 will automatically memorize facts from conversation history.": "A0 automatycznie zapamiętuje fakty z historii rozmowy.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 zapisuje krótką, datowaną notatkę o tym, co się stało, przy każdej odpowiedzi. Dodaje około 1 wywołania LLM pomocniczego na turę.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero automatycznie przywołuje wpisy pamięci na podstawie kontekstu rozmowy.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero automatycznie przywołuje wpisy pamięci na podstawie kontekstu rozmowy.",
     "All Areas": "Wszystkie obszary",
     "Area": "Obszar",
     "Area:": "Obszar:",

@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Vis ikke automatisk igen",
     "Done": "Færdig",
     "Find it": "Find det",
-    "Free up space with AOCleaner": "Frigør plads med AOCleaner",
+    "Free up space with A0Cleaner": "Frigør plads med A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Hvis Agent Zero er offline, når en tilbagevendende opgave forfalder, kører den automatisk, når din instans er online igen.",
     "Improved scheduled tasks": "Forbedrede planlagte opgaver",
     "New built-in plugin": "Nyt indbygget plugin",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Dias med nyheder",
     "You're in control": "Du har kontrollen",
     "Your scheduled tasks catch up after downtime": "Dine planlagte opgaver indhenter det forsømte efter nedetid",
+    "before a manual cleanup. You can add custom folders.": "før en manuel oprydning. Du kan tilføje egne mapper.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "under Plugins → Indbygget → A0Cleaner → Åbn for at åbne pluginets skærm.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "er slået til som standard og kører mandag kl. 9. Vælg, hvad der skal ryddes op, og tilpas tidsplanen på konfigurationssiden.",
     "{currentIndex} of {length}": "{currentIndex} af {length}"
   },
   "_whatsapp_integration": {

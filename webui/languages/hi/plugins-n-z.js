@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "अपने-आप दोबारा न दिखाएँ",
     "Done": "हो गया",
     "Find it": "इसे ढूँढें",
-    "Free up space with AOCleaner": "AOCleaner से जगह खाली करें",
+    "Free up space with A0Cleaner": "A0Cleaner से जगह खाली करें",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "अगर किसी दोहराव वाले टास्क के समय Agent Zero ऑफ़लाइन हो, तो आपका इंस्टेंस ऑनलाइन लौटते ही वह अपने-आप चलता है।",
     "Improved scheduled tasks": "बेहतर शेड्यूल किए गए टास्क",
     "New built-in plugin": "नया बिल्ट-इन प्लगइन",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "'नया क्या है' स्लाइड",
     "You're in control": "नियंत्रण आपके हाथ में",
     "Your scheduled tasks catch up after downtime": "आपके शेड्यूल किए गए टास्क डाउनटाइम के बाद पूरे हो जाते हैं",
+    "before a manual cleanup. You can add custom folders.": "मैन्युअल सफ़ाई से पहले। आप अपने फ़ोल्डर जोड़ सकते हैं।",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "प्लगइन → बिल्ट-इन → A0Cleaner → खोलें में, प्लगइन की स्क्रीन खोलने के लिए।",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "डिफ़ॉल्ट रूप से चालू है और सोमवार सुबह 9 बजे चलती है। कॉन्फ़िगरेशन पेज में चुनें कि क्या साफ़ करना है और शेड्यूल बदलें।",
     "{currentIndex} of {length}": "{length} में से {currentIndex}"
   },
   "_whatsapp_integration": {

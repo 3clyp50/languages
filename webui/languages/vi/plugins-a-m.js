@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 sẽ tự hợp nhất các ký ức tương tự bằng LLM tiện ích. Cải thiện chất lượng bộ nhớ theo thời gian, thêm 2 lời gọi LLM tiện ích mỗi ký ức.",
     "A0 will automatically memorize facts from conversation history.": "A0 sẽ tự ghi nhớ các sự việc từ lịch sử cuộc trò chuyện.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 ghi một ghi chú ngắn có ngày về những gì đã xảy ra mỗi khi phản hồi. Thêm khoảng 1 lời gọi LLM tiện ích mỗi lượt.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero sẽ tự gợi lại ký ức dựa trên ngữ cảnh cuộc trò chuyện.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero sẽ tự gợi lại ký ức dựa trên ngữ cảnh cuộc trò chuyện.",
     "All Areas": "Tất cả khu vực",
     "Area": "Khu vực",
     "Area:": "Khu vực:",

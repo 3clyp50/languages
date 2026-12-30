@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Jangan tunjukkan secara automatik lagi",
     "Done": "Selesai",
     "Find it": "Cari di sini",
-    "Free up space with AOCleaner": "Kosongkan ruang dengan AOCleaner",
+    "Free up space with A0Cleaner": "Kosongkan ruang dengan A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Jika Agent Zero luar talian apabila tugas berulang tiba masanya, ia berjalan secara automatik apabila tika anda kembali dalam talian.",
     "Improved scheduled tasks": "Tugas berjadual dipertingkatkan",
     "New built-in plugin": "Pemalam terbina dalam baharu",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Slaid Apa Yang Baharu",
     "You're in control": "Anda yang mengawal",
     "Your scheduled tasks catch up after downtime": "Tugas berjadual anda menyusul selepas masa henti",
+    "before a manual cleanup. You can add custom folders.": "sebelum pembersihan manual. Anda boleh menambah folder tersuai.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "di Pemalam → Terbina dalam → A0Cleaner → Buka untuk membuka skrin pemalam.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "dihidupkan secara lalai dan berjalan pada hari Isnin pukul 9 pagi. Pilih perkara yang dibersihkan dan laraskan jadual di halaman konfigurasi.",
     "{currentIndex} of {length}": "{currentIndex} daripada {length}"
   },
   "_whatsapp_integration": {

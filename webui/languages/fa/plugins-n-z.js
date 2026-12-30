@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "دیگر خودکار نمایش داده نشود",
     "Done": "انجام شد",
     "Find it": "پیدا کردن",
-    "Free up space with AOCleaner": "با AOCleaner فضا آزاد کنید",
+    "Free up space with A0Cleaner": "با A0Cleaner فضا آزاد کنید",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "اگر هنگام موعد وظیفه تکرارشونده Agent Zero آفلاین باشد، پس از آنلاین شدن نمونه شما خودکار اجرا می‌شود.",
     "Improved scheduled tasks": "وظایف زمان‌بندی‌شده بهتر",
     "New built-in plugin": "افزونه داخلی جدید",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "اسلایدهای تازه‌ها",
     "You're in control": "اختیار با شماست",
     "Your scheduled tasks catch up after downtime": "وظایف زمان‌بندی‌شده شما پس از قطعی جبران می‌شوند",
+    "before a manual cleanup. You can add custom folders.": "پیش از پاک‌سازی دستی. می‌توانید پوشه‌های دلخواه اضافه کنید.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "در افزونه‌ها → داخلی → A0Cleaner → باز کردن برای باز کردن صفحه افزونه.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "به‌طور پیش‌فرض فعال است و دوشنبه‌ها ساعت 9 صبح اجرا می‌شود. در صفحه پیکربندی، موارد پاک‌سازی را انتخاب و زمان‌بندی را تنظیم کنید.",
     "{currentIndex} of {length}": "{currentIndex} از {length}"
   },
   "_whatsapp_integration": {

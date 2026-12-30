@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Ära näita enam automaatselt",
     "Done": "Valmis",
     "Find it": "Leia see",
-    "Free up space with AOCleaner": "Vabasta ruumi A0Cleaneriga",
+    "Free up space with A0Cleaner": "Vabasta ruumi A0Cleaneriga",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Kui Agent Zero on korduva ülesande tähtajal võrguühenduseta, käivitatakse see automaatselt, kui sinu eksemplar on taas võrgus.",
     "Improved scheduled tasks": "Täiustatud ajastatud ülesanded",
     "New built-in plugin": "Uus sisseehitatud plugin",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Uudiste slaidid",
     "You're in control": "Sina otsustad",
     "Your scheduled tasks catch up after downtime": "Sinu ajastatud ülesanded tehakse pärast seisakut järele",
+    "before a manual cleanup. You can add custom folders.": "enne käsitsi puhastamist. Saad lisada oma kaustu.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "menüüst Pluginad → Sisseehitatud → A0Cleaner → Ava, et avada plugina vaade.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "on vaikimisi sees ja käivitub esmaspäeval kell 9. Vali seadistuslehel, mida puhastada, ja kohanda ajakava.",
     "{currentIndex} of {length}": "{currentIndex}/{length}"
   },
   "_whatsapp_integration": {

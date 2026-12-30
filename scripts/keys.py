@@ -7,7 +7,7 @@ Prints the English text that has no translation yet as { namespace: { text: "" }
 translations whose English text is gone on stderr. Names, codes and developer messages show up
 as untranslated too: leave them out and they stay in English.
 
-Keys come from markup text and capitalized string literals in JavaScript, <script> blocks,
+Keys come from markup text and capitalized or full-sentence string literals in JavaScript, <script> blocks,
 Alpine expressions, the Python banners of the welcome screen and plugin descriptions.
 Template literals become placeholder keys: `Project: ${p.name}` -> "Project: {name}".
 """
@@ -27,6 +27,7 @@ STRING = re.compile(r"""(["'])((?:\\.|(?!\1)[^\\\n])+)\1|`((?:\\.|[^\\`])+)`""")
 CHOICE = re.compile(r"""\$\{[^{}]*\?\s*(["'])([^"'{}]*)\1\s*:\s*(["'])([^"'{}]*)\3\s*\}""")
 INTERPOLATION = re.compile(r"\$\{([^{}]*)\}")
 UI_TEXT = re.compile(r"^[A-Z][a-z]")
+SENTENCE = re.compile(r"^[a-z]+(?: [^<>$=;`\\]+){3,}[.!?]$")  # text that continues a title: "is on by default."
 LEADING_PLACEHOLDER = re.compile(r"^\{\w+\} [A-Za-z(]")
 PLACEHOLDER = re.compile(r"\{\w+\}")
 CODE_ATTR = ("x-", ":", "@")
@@ -59,14 +60,14 @@ def _is_ui_template(text: str) -> bool:
 
 
 def literal_keys(code: str) -> set[str]:
-    """UI text in string literals: capitalized text, or a template that opens with a value.
+    """UI text in string literals: capitalized text, a whole sentence, or a template that opens with a value.
     ${...} becomes a {name} placeholder."""
     keys = set()
     for quote, plain, template in STRING.findall(CONSOLE.sub("", code)):
         for text in map(_clean, _variants(template) if template else [plain]):
             if UI_TEXT.match(text) and not (" " not in text and re.search(r"[a-z][A-Z]", text)):
                 keys.add(text)
-            elif template and _is_ui_template(text):
+            elif SENTENCE.match(text) or template and _is_ui_template(text):
                 keys.add(text)
     return keys
 

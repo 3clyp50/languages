@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Ekki sýna sjálfkrafa aftur",
     "Done": "Lokið",
     "Find it": "Finna",
-    "Free up space with AOCleaner": "Losaðu pláss með A0Cleaner",
+    "Free up space with A0Cleaner": "Losaðu pláss með A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Ef Agent Zero er ótengt þegar komið er að endurteknu verki keyrist það sjálfkrafa þegar tilvikið þitt kemst aftur í samband.",
     "Improved scheduled tasks": "Endurbætt tímasett verk",
     "New built-in plugin": "Ný innbyggð viðbót",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Skyggnur með nýjungum",
     "You're in control": "Þú ræður ferðinni",
     "Your scheduled tasks catch up after downtime": "Tímasett verk vinna upp eftir niðritíma",
+    "before a manual cleanup. You can add custom folders.": "fyrir handvirka hreinsun. Þú getur bætt við eigin möppum.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "undir Viðbætur → Innbyggt → A0Cleaner → Opna til að opna skjá viðbótarinnar.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "er sjálfgefið virk og keyrir á mánudögum kl. 9. Veldu hvað er hreinsað og stilltu tímaáætlunina á stillingasíðunni.",
     "{currentIndex} of {length}": "{currentIndex} af {length}"
   },
   "_whatsapp_integration": {

@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 benzer bellek kayıtlarını Yardımcı LLM ile otomatik olarak birleştirir. Zamanla bellek kalitesini artırır, kayıt başına 2 yardımcı LLM çağrısı ekler.",
     "A0 will automatically memorize facts from conversation history.": "A0 konuşma geçmişindeki bilgileri otomatik olarak belleğe alır.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 her yanıt verdiğinde olanların tarihli kısa bir notunu kaydeder. Tur başına yaklaşık 1 yardımcı LLM çağrısı ekler.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero konuşma bağlamına göre bellek kayıtlarını otomatik olarak geri çağırır.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero konuşma bağlamına göre bellek kayıtlarını otomatik olarak geri çağırır.",
     "All Areas": "Tüm alanlar",
     "Area": "Alan",
     "Area:": "Alan:",

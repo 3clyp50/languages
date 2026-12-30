@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Ne prikazuj više automatski",
     "Done": "Gotovo",
     "Find it": "Pronađi",
-    "Free up space with AOCleaner": "Oslobodite prostor uz AOCleaner",
+    "Free up space with A0Cleaner": "Oslobodite prostor uz A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Ako je Agent Zero van mreže kada dođe vreme za ponavljajući zadatak, on se automatski pokreće kada vaša instanca ponovo bude na mreži.",
     "Improved scheduled tasks": "Poboljšani zakazani zadaci",
     "New built-in plugin": "Novi ugrađeni dodatak",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Slajdovi sa novostima",
     "You're in control": "Vi imate kontrolu",
     "Your scheduled tasks catch up after downtime": "Vaši zakazani zadaci sustižu raspored posle prekida rada",
+    "before a manual cleanup. You can add custom folders.": "pre ručnog čišćenja. Možete dodati svoje fascikle.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "u Dodaci → Ugrađeno → A0Cleaner → Otvori za ekran dodatka.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "je podrazumevano uključeno i pokreće se ponedeljkom u 9 sati. Na stranici sa podešavanjima izaberite šta se čisti i prilagodite raspored.",
     "{currentIndex} of {length}": "{currentIndex} od {length}"
   },
   "_whatsapp_integration": {

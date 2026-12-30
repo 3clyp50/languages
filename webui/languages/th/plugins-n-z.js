@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "ไม่ต้องแสดงอัตโนมัติอีก",
     "Done": "เสร็จสิ้น",
     "Find it": "ค้นหาดู",
-    "Free up space with AOCleaner": "เพิ่มพื้นที่ว่างด้วย AOCleaner",
+    "Free up space with A0Cleaner": "เพิ่มพื้นที่ว่างด้วย A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "หาก Agent Zero ออฟไลน์เมื่อถึงกำหนดของงานที่ทำซ้ำ งานจะรันอัตโนมัติเมื่ออินสแตนซ์กลับมาออนไลน์",
     "Improved scheduled tasks": "งานตามกำหนดเวลาที่ดีขึ้น",
     "New built-in plugin": "ปลั๊กอินในตัวใหม่",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "สไลด์มีอะไรใหม่",
     "You're in control": "คุณเป็นผู้ควบคุม",
     "Your scheduled tasks catch up after downtime": "งานตามกำหนดเวลาของคุณจะตามทันหลังช่วงหยุดทำงาน",
+    "before a manual cleanup. You can add custom folders.": "ก่อนล้างด้วยตนเอง คุณเพิ่มโฟลเดอร์ของคุณเองได้",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "ที่ ปลั๊กอิน → ในตัว → A0Cleaner → เปิด เพื่อเปิดหน้าจอปลั๊กอิน",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "เปิดใช้งานโดยค่าเริ่มต้นและทำงานทุกวันจันทร์เวลา 9:00 น. เลือกสิ่งที่จะล้างและปรับกำหนดเวลาได้ในหน้าการกำหนดค่า",
     "{currentIndex} of {length}": "{currentIndex} จาก {length}"
   },
   "_whatsapp_integration": {

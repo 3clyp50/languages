@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Huwag nang awtomatikong ipakita ulit",
     "Done": "Tapos na",
     "Find it": "Hanapin ito",
-    "Free up space with AOCleaner": "Magbakante ng espasyo gamit ang AOCleaner",
+    "Free up space with A0Cleaner": "Magbakante ng espasyo gamit ang A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Kung offline ang Agent Zero kapag oras na ng paulit-ulit na task, awtomatiko itong tatakbo pagbalik online ng instance mo.",
     "Improved scheduled tasks": "Pinahusay na mga naka-schedule na task",
     "New built-in plugin": "Bagong built-in na plugin",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Mga slide ng Ano'ng Bago",
     "You're in control": "Ikaw ang may kontrol",
     "Your scheduled tasks catch up after downtime": "Humahabol ang mga naka-schedule na task mo pagkatapos ng downtime",
+    "before a manual cleanup. You can add custom folders.": "bago ang manual na paglilinis. Puwede kang magdagdag ng mga custom na folder.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "sa Mga plugin → Built-in → A0Cleaner → Buksan para sa screen ng plugin.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "ay naka-on bilang default at tumatakbo tuwing Lunes ng 9 AM. Piliin kung ano ang lilinisin at ayusin ang iskedyul sa config page.",
     "{currentIndex} of {length}": "{currentIndex} sa {length}"
   },
   "_whatsapp_integration": {

@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "不再自动显示",
     "Done": "完成",
     "Find it": "如何找到",
-    "Free up space with AOCleaner": "使用 A0Cleaner 释放空间",
+    "Free up space with A0Cleaner": "使用 A0Cleaner 释放空间",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "如果周期任务到期时 Agent Zero 处于离线状态，实例恢复在线后会自动运行该任务。",
     "Improved scheduled tasks": "定时任务改进",
     "New built-in plugin": "新增内置插件",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "新功能幻灯片",
     "You're in control": "由你掌控",
     "Your scheduled tasks catch up after downtime": "停机后，定时任务会自动补运行",
+    "before a manual cleanup. You can add custom folders.": "后再手动清理。你也可以添加自定义文件夹。",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "依次打开 插件 → 内置 → A0Cleaner → 打开，进入插件界面。",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "默认开启，每周一上午 9 点运行。可在配置页面选择清理内容并调整时间。",
     "{currentIndex} of {length}": "{currentIndex} / {length}"
   },
   "_whatsapp_integration": {

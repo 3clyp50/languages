@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 koondab sarnased mälukirjed automaatselt abimudeli abil. Parandab aja jooksul mälu kvaliteeti, lisab 2 abimudeli kutset mälukirje kohta.",
     "A0 will automatically memorize facts from conversation history.": "A0 jätab vestlusajaloost faktid automaatselt meelde.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "A0 salvestab iga kord vastates lühikese kuupäevaga märke toimunu kohta. Lisab umbes 1 abimudeli kutse vooru kohta.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Agent Zero toob vestluse konteksti põhjal mälukirjed automaatselt esile.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Agent Zero toob vestluse konteksti põhjal mälukirjed automaatselt esile.",
     "All Areas": "Kõik alad",
     "Area": "Ala",
     "Area:": "Ala:",

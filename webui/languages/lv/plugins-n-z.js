@@ -1005,7 +1005,7 @@ export default {
     "Don't show automatically again": "Vairs nerādīt automātiski",
     "Done": "Gatavs",
     "Find it": "Atrast",
-    "Free up space with AOCleaner": "Atbrīvojiet vietu ar AOCleaner",
+    "Free up space with A0Cleaner": "Atbrīvojiet vietu ar A0Cleaner",
     "If Agent Zero is offline when a recurring task is due, it runs automatically when your instance is back online.": "Ja periodiska uzdevuma laikā Agent Zero ir bezsaistē, tas tiek izpildīts automātiski, kad instance atkal ir tiešsaistē.",
     "Improved scheduled tasks": "Uzlaboti ieplānotie uzdevumi",
     "New built-in plugin": "Jauns iebūvēts spraudnis",
@@ -1025,6 +1025,9 @@ export default {
     "What's New slides": "Jaunumu slaidi",
     "You're in control": "Jūs nosakāt",
     "Your scheduled tasks catch up after downtime": "Ieplānotie uzdevumi pēc dīkstāves tiek atgūti",
+    "before a manual cleanup. You can add custom folders.": "pirms manuālas tīrīšanas. Varat pievienot savas mapes.",
+    "in Plugins → Builtin → A0Cleaner → Open for the plugin screen.": "šeit: Spraudņi → Iebūvēts → A0Cleaner → Atvērt, lai atvērtu spraudņa ekrānu.",
+    "is on by default and runs on Monday at 9 AM. Choose what it cleans and adjust the schedule in the config page.": "pēc noklusējuma ir ieslēgta un notiek pirmdienās plkst. 9. Konfigurācijas lapā izvēlieties, ko tīrīt, un pielāgojiet grafiku.",
     "{currentIndex} of {length}": "{currentIndex} no {length}"
   },
   "_whatsapp_integration": {

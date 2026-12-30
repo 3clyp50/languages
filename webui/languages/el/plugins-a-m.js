@@ -1134,7 +1134,7 @@ export default {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "Το A0 θα συγχωνεύει αυτόματα παρόμοιες αναμνήσεις με το βοηθητικό LLM. Βελτιώνει την ποιότητα της μνήμης με τον χρόνο και προσθέτει 2 κλήσεις βοηθητικού LLM ανά ανάμνηση.",
     "A0 will automatically memorize facts from conversation history.": "Το A0 θα απομνημονεύει αυτόματα γεγονότα από το ιστορικό συνομιλίας.",
     "A0 will record a short dated note of what happened each time it responds. Adds about 1 utility LLM call per turn.": "Το A0 θα καταγράφει μια σύντομη χρονολογημένη σημείωση για το τι συνέβη κάθε φορά που αποκρίνεται. Προσθέτει περίπου 1 κλήση βοηθητικού LLM ανά γύρο.",
-    "Agent Zero will automatically recall memories based on convesation context.": "Το Agent Zero θα ανακαλεί αυτόματα αναμνήσεις με βάση το πλαίσιο της συνομιλίας.",
+    "Agent Zero will automatically recall memories based on conversation context.": "Το Agent Zero θα ανακαλεί αυτόματα αναμνήσεις με βάση το πλαίσιο της συνομιλίας.",
     "All Areas": "Όλες οι περιοχές",
     "Area": "Περιοχή",
     "Area:": "Περιοχή:",
