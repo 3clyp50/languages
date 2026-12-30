@@ -4,6 +4,8 @@ Use Agent Zero in your own language. Choose from 42 translations, or add another
 
 ![The Agent Zero welcome screen in Italian](screenshots/welcome.webp)
 
+It needs Agent Zero 3.2 or later.
+
 ## Choose your language
 
 Agent Zero stays in English until you pick another language.
@@ -19,6 +21,10 @@ The choice applies to everyone who uses this Agent Zero. To go back, choose **En
 Arabic, Bulgarian, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Malay, Norwegian Bokmål, Persian, Polish, Portuguese (Brazil and Portugal), Romanian, Russian, Serbian (Latin), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese.
 
 In Arabic, Hebrew and Persian the whole page reads from right to left. Code stays left to right.
+
+| Chinese | Arabic |
+| --- | --- |
+| ![The welcome screen in Simplified Chinese](screenshots/welcome-chinese.webp) | ![The welcome screen in Arabic, reading from right to left](screenshots/welcome-arabic.webp) |
 
 The translations were written with AI, and most have not been checked by a native speaker yet. If a word reads wrong in your language, please open an issue or a pull request.
 
