@@ -1,0 +1,35 @@
+<html>
+<head>
+  <title>Interface Language</title>
+  <script type="module">
+    import { LANGUAGES } from "/plugins/interface_language/webui/lookup.js";
+    globalThis.interfaceLanguages = LANGUAGES.map((code) => {
+      const name = new Intl.DisplayNames([code], { type: "language" }).of(code);
+      return { code, label: name.charAt(0).toLocaleUpperCase(code) + name.slice(1) };
+    });
+  </script>
+</head>
+<body>
+  <div x-data>
+    <template x-if="config">
+      <div class="field">
+        <div class="field-label">
+          <div class="field-title">Language</div>
+          <div class="field-description">
+            Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.
+          </div>
+        </div>
+        <div class="field-control">
+          <select x-model="config.language">
+            <option value="en" translate="no">English</option>
+            <option value="auto">Automatic (browser)</option>
+            <template x-for="language in interfaceLanguages" :key="language.code">
+              <option :value="language.code" :selected="config.language === language.code" x-text="language.label"></option>
+            </template>
+          </select>
+        </div>
+      </div>
+    </template>
+  </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+name: interface_language
+title: Interface Language
+description: Use Agent Zero in your own language. Italian is included, and adding another language takes two files.
+version: 1.0.0
+settings_sections:
+  - agent
+per_project_config: false
+per_agent_config: false
