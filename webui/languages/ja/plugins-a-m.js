@@ -1123,10 +1123,12 @@ export default {
     "Yes": "はい"
   },
   "languages": {
+    "Agent language": "エージェントの言語",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "エージェントがこの言語で会話するようにします。「デフォルト」では、通常は入力した言語に合わせて応答します。",
     "Automatic (browser)": "自動 (ブラウザー)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "メニュー、ボタン、設定の言語を選びます。チャット、ファイル、名前はそのままです。",
     "Could not load the interface language": "表示言語を読み込めませんでした",
-    "Language": "言語",
+    "Interface language": "表示言語",
     "Languages": "言語",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "42 の翻訳から選んで、お好きな言語で Agent Zero を使えます。"
   },

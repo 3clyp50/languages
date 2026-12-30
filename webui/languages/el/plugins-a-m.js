@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Ναι"
   },
   "languages": {
+    "Agent language": "Γλώσσα πράκτορα",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Ζητήστε από τον πράκτορα να σας μιλά σε αυτή τη γλώσσα. Με την «Προεπιλογή» ακολουθεί συνήθως τη γλώσσα στην οποία γράφετε.",
     "Automatic (browser)": "Αυτόματα (πρόγραμμα περιήγησης)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Επιλέξτε τη γλώσσα των μενού, των κουμπιών και των ρυθμίσεων. Οι συνομιλίες, τα αρχεία και τα ονόματά σας μένουν ως έχουν.",
     "Could not load the interface language": "Δεν ήταν δυνατή η φόρτωση της γλώσσας διεπαφής",
-    "Language": "Γλώσσα",
+    "Interface language": "Γλώσσα διεπαφής",
     "Languages": "Γλώσσες",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Χρησιμοποιήστε το Agent Zero στη δική σας γλώσσα, με 42 διαθέσιμες μεταφράσεις."
   },

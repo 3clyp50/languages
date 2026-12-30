@@ -1123,10 +1123,12 @@ export default {
     "Yes": "بله"
   },
   "languages": {
+    "Agent language": "زبان عامل",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "از عامل بخواهید با شما به این زبان صحبت کند. با گزینه «پیش‌فرض» معمولاً از زبانی که می‌نویسید پیروی می‌کند.",
     "Automatic (browser)": "خودکار (مرورگر)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "زبان منوها، دکمه‌ها و تنظیمات را انتخاب کنید. گفتگوها، فایل‌ها و نام‌های شما همان‌طور که هستند می‌مانند.",
     "Could not load the interface language": "بارگذاری زبان رابط کاربری ممکن نشد",
-    "Language": "زبان",
+    "Interface language": "زبان رابط کاربری",
     "Languages": "زبان‌ها",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "از Agent Zero به زبان خودتان استفاده کنید، با 42 ترجمه برای انتخاب."
   },

@@ -1,7 +1,7 @@
 name: languages
 title: Languages
 description: Use Agent Zero in your own language, with 42 translations to choose from.
-version: 1.0.1
+version: 1.1.0
 a0_version: ">=3.2"
 settings_sections:
   - agent

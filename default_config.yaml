@@ -1,1 +1,2 @@
 language: en
+agent_language: "" # a language name, such as Italiano; empty adds nothing to the prompt

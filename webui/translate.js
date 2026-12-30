@@ -4,6 +4,7 @@ import { store as settings } from "/components/settings/settings-store.js";
 import { FILES, RTL, SOURCE, lookup, resolveLanguage } from "./lookup.js";
 
 const PLUGIN = "languages";
+const LOCALE_FIELDS = "/plugins/languages/webui/locale.html";
 const ATTRS = ["title", "placeholder", "aria-label", "data-bs-original-title"];
 const SKIP = [
   "script, style, code, pre, textarea, svg, x-icon, [contenteditable], [translate=no]",
@@ -95,8 +96,18 @@ function translateTree(root) {
   }
 }
 
+// Settings → Locale has no slot for plugins: add the language fields when the section appears.
+function addLocaleFields() {
+  const section = document.getElementById("section-locale");
+  if (!section || section.querySelector(`x-component[path="${LOCALE_FIELDS}"]`)) return;
+  const fields = document.createElement("x-component");
+  fields.setAttribute("path", LOCALE_FIELDS);
+  section.append(fields);
+}
+
 // Every text node and attribute, however it was rendered: markup, x-text, toasts, DOM built in JS.
 const observer = new MutationObserver((records) => {
+  addLocaleFields();
   if (language === SOURCE) return;
   for (const record of records) {
     if (record.type === "childList") record.addedNodes.forEach(translateTree);

@@ -1103,10 +1103,12 @@ export default {
     "Yes": "Sì"
   },
   "languages": {
+    "Agent language": "Lingua dell'agente",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Chiedi all'agente di parlare con te in questa lingua. Con Predefinito, di solito segue la lingua in cui scrivi.",
     "Automatic (browser)": "Automatica (browser)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Scegli la lingua di menu, pulsanti e impostazioni. Le tue chat, i file e i nomi restano come sono.",
     "Could not load the interface language": "Impossibile caricare la lingua dell'interfaccia",
-    "Language": "Lingua",
+    "Interface language": "Lingua dell'interfaccia",
     "Languages": "Lingue",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Usa Agent Zero nella tua lingua, con 42 traduzioni tra cui scegliere."
   },

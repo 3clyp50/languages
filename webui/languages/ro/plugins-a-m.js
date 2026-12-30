@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Da"
   },
   "languages": {
+    "Agent language": "Limba agentului",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Cereți agentului să vorbească cu dumneavoastră în această limbă. Cu „Implicit”, urmează de obicei limba în care scrieți.",
     "Automatic (browser)": "Automat (browser)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Alegeți limba meniurilor, butoanelor și setărilor. Chaturile, fișierele și numele rămân neschimbate.",
     "Could not load the interface language": "Limba interfeței nu a putut fi încărcată",
-    "Language": "Limbă",
+    "Interface language": "Limba interfeței",
     "Languages": "Limbi",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Folosiți Agent Zero în limba dvs., cu 42 de traduceri la alegere."
   },

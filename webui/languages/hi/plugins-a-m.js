@@ -1123,10 +1123,12 @@ export default {
     "Yes": "हाँ"
   },
   "languages": {
+    "Agent language": "एजेंट की भाषा",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "एजेंट से इस भाषा में बात करने के लिए कहें। \"डिफ़ॉल्ट\" पर वह आम तौर पर उसी भाषा में बात करता है जिसमें आप लिखते हैं।",
     "Automatic (browser)": "स्वचालित (ब्राउज़र)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "मेन्यू, बटन और सेटिंग की भाषा चुनें। आपकी चैट, फ़ाइलें और नाम वैसे ही रहते हैं।",
     "Could not load the interface language": "इंटरफ़ेस की भाषा लोड नहीं हो सकी",
-    "Language": "भाषा",
+    "Interface language": "इंटरफ़ेस की भाषा",
     "Languages": "भाषाएँ",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Agent Zero को अपनी भाषा में इस्तेमाल करें, 42 अनुवादों में से चुनकर।"
   },

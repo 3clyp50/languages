@@ -1,0 +1,22 @@
+<html>
+<head>
+  <script type="module">
+    import { store } from "/plugins/languages/webui/languages-store.js";
+  </script>
+  <style>
+    /* the divider Agent Zero draws between fields */
+    #section-locale x-component[path$="languages/webui/locale.html"] .field:first-child {
+      border-top: 1px solid color-mix(in srgb, var(--color-border) 24%, transparent);
+    }
+  </style>
+</head>
+<body>
+  <div
+    x-data="{ get config() { return $store.languages.config; } }"
+    x-init="$store.languages.load()"
+    x-destroy="$store.languages.config = null"
+  >
+    <x-component path="/plugins/languages/webui/config.html"></x-component>
+  </div>
+</body>
+</html>

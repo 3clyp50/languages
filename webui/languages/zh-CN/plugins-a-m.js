@@ -1123,10 +1123,12 @@ export default {
     "Yes": "是"
   },
   "languages": {
+    "Agent language": "智能体语言",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "让智能体用这种语言与你交流。选择“默认”时，它通常会使用你输入的语言。",
     "Automatic (browser)": "自动（跟随浏览器）",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "选择菜单、按钮和设置的语言。你的对话、文件和名称保持不变。",
     "Could not load the interface language": "无法加载界面语言",
-    "Language": "语言",
+    "Interface language": "界面语言",
     "Languages": "语言",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "以你自己的语言使用 Agent Zero，有 42 种翻译可供选择。"
   },

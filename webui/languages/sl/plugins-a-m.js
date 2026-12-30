@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Da"
   },
   "languages": {
+    "Agent language": "Jezik agenta",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Agent se bo z vami pogovarjal v tem jeziku. Z možnostjo »Privzeto« običajno sledi jeziku, v katerem pišete.",
     "Automatic (browser)": "Samodejno (brskalnik)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izberite jezik menijev, gumbov in nastavitev. Vaši klepeti, datoteke in imena ostanejo taki, kot so.",
     "Could not load the interface language": "Jezika vmesnika ni bilo mogoče naložiti",
-    "Language": "Jezik",
+    "Interface language": "Jezik vmesnika",
     "Languages": "Jeziki",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Uporabljajte Agent Zero v svojem jeziku, na izbiro je 42 prevodov."
   },

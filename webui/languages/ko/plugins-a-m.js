@@ -1123,10 +1123,12 @@ export default {
     "Yes": "예"
   },
   "languages": {
+    "Agent language": "에이전트 언어",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "에이전트가 이 언어로 대화하도록 요청합니다. '기본값'이면 보통 사용자가 쓰는 언어를 따릅니다.",
     "Automatic (browser)": "자동(브라우저)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "메뉴, 버튼, 설정의 언어를 선택하세요. 채팅, 파일, 이름은 그대로 유지됩니다.",
     "Could not load the interface language": "인터페이스 언어를 불러올 수 없습니다",
-    "Language": "언어",
+    "Interface language": "인터페이스 언어",
     "Languages": "언어",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "42개 번역 중에서 골라 Agent Zero를 원하는 언어로 사용하세요."
   },

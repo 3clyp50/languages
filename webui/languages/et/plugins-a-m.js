@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Jah"
   },
   "languages": {
+    "Agent language": "Agendi keel",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Palu agendil sinuga selles keeles rääkida. Valikuga „Vaikimisi“ järgib ta tavaliselt keelt, milles kirjutad.",
     "Automatic (browser)": "Automaatne (brauser)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Vali menüüde, nuppude ja seadete keel. Sinu vestlused, failid ja nimed jäävad muutmata.",
     "Could not load the interface language": "Liidese keelt ei õnnestunud laadida",
-    "Language": "Keel",
+    "Interface language": "Liidese keel",
     "Languages": "Keeled",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Kasuta Agent Zerot oma keeles – valida on 42 tõlke vahel."
   },

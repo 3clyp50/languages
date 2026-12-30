@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Jā"
   },
   "languages": {
+    "Agent language": "Aģenta valoda",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Lūdziet aģentam sarunāties ar jums šajā valodā. Ar iestatījumu “Noklusējums” tas parasti seko valodai, kurā rakstāt.",
     "Automatic (browser)": "Automātiski (pārlūks)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izvēlieties izvēļņu, pogu un iestatījumu valodu. Jūsu tērzēšanas, faili un nosaukumi paliek nemainīti.",
     "Could not load the interface language": "Neizdevās ielādēt saskarnes valodu",
-    "Language": "Valoda",
+    "Interface language": "Saskarnes valoda",
     "Languages": "Valodas",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Lietojiet Agent Zero savā valodā — pieejami 42 tulkojumi."
   },

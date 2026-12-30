@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Igen"
   },
   "languages": {
+    "Agent language": "Az ügynök nyelve",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Kérje meg az ügynököt, hogy ezen a nyelven beszéljen Önnel. Az „Alapértelmezett” beállítással általában azt a nyelvet követi, amelyen ír.",
     "Automatic (browser)": "Automatikus (böngésző)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Válassza ki a menük, gombok és beállítások nyelvét. A csevegései, fájljai és nevei változatlanok maradnak.",
     "Could not load the interface language": "Nem sikerült betölteni a felület nyelvét",
-    "Language": "Nyelv",
+    "Interface language": "A felület nyelve",
     "Languages": "Nyelvek",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Használja az Agent Zero alkalmazást saját nyelvén, 42 fordítás közül választva."
   },

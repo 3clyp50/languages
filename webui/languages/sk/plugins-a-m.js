@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Áno"
   },
   "languages": {
+    "Agent language": "Jazyk agenta",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Agent s vami bude hovoriť týmto jazykom. Pri voľbe „Predvolené“ sa zvyčajne riadi jazykom, ktorým píšete.",
     "Automatic (browser)": "Automaticky (podľa prehliadača)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Vyberte jazyk ponúk, tlačidiel a nastavení. Vaše chaty, súbory a názvy zostanú tak, ako sú.",
     "Could not load the interface language": "Jazyk rozhrania sa nepodarilo načítať",
-    "Language": "Jazyk",
+    "Interface language": "Jazyk rozhrania",
     "Languages": "Jazyky",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Používajte Agent Zero vo vlastnom jazyku, na výber je 42 prekladov."
   },

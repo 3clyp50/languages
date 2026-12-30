@@ -10,11 +10,17 @@ It needs Agent Zero 3.2 or later.
 
 Agent Zero stays in English until you pick another language.
 
-1. Open **Settings → Agent** and find **Languages** in the plugin list.
-2. Choose a language, or **Automatic (browser)** to follow your browser.
+1. Open **Settings → Agent Settings → Locale**.
+2. Under **Interface language**, choose a language, or **Automatic (browser)** to follow your browser.
 3. Select **Save**. The interface changes right away, with no reload.
 
 The choice applies to everyone who uses this Agent Zero. To go back, choose **English** or turn the plugin off and reload the page.
+
+## Choose the agent's language
+
+The agent usually answers in the language you write in. To make it stick to one, choose it under **Agent language** in the same place and select **Save**.
+
+This adds one line to the agent's instructions: "Talk with the user in Italiano, unless they ask for another language." With **Default**, nothing is added.
 
 ## Languages
 
@@ -34,7 +40,7 @@ Menus, buttons, settings, notifications and the bundled plugins are translated. 
 
 Some text stays in English: names such as Plugin Hub, dates and times, the sign-in page, other community plugins, and anything Agent Zero has added or reworded since the last update of this plugin.
 
-This only changes the interface. The agent already answers in the language you write in.
+The interface language doesn't change how the agent talks. That is the **Agent language** setting.
 
 ## Add a language
 

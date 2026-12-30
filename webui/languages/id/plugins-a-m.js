@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Ya"
   },
   "languages": {
+    "Agent language": "Bahasa agen",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Minta agen berbicara dengan Anda dalam bahasa ini. Dengan Default, agen biasanya mengikuti bahasa yang Anda pakai.",
     "Automatic (browser)": "Otomatis (browser)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pilih bahasa menu, tombol, dan pengaturan. Chat, file, dan nama Anda tetap apa adanya.",
     "Could not load the interface language": "Tidak dapat memuat bahasa antarmuka",
-    "Language": "Bahasa",
+    "Interface language": "Bahasa antarmuka",
     "Languages": "Bahasa",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Gunakan Agent Zero dalam bahasa Anda, dengan 42 terjemahan untuk dipilih."
   },

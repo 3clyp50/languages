@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Já"
   },
   "languages": {
+    "Agent language": "Tungumál fulltrúa",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Biddu fulltrúann að tala við þig á þessu tungumáli. Með „Sjálfgefið“ fylgir hann yfirleitt tungumálinu sem þú skrifar á.",
     "Automatic (browser)": "Sjálfvirkt (vafri)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Veldu tungumál valmynda, hnappa og stillinga. Spjöllin, skrárnar og nöfnin þín haldast eins og þau eru.",
     "Could not load the interface language": "Ekki tókst að hlaða tungumáli viðmótsins",
-    "Language": "Tungumál",
+    "Interface language": "Tungumál viðmóts",
     "Languages": "Tungumál",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Notaðu Agent Zero á þínu tungumáli, með 42 þýðingum til að velja úr."
   },

@@ -1123,10 +1123,12 @@ export default {
     "Yes": "כן"
   },
   "languages": {
+    "Agent language": "שפת הסוכן",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "הסוכן יתבקש לדבר איתך בשפה הזו. עם האפשרות \"ברירת מחדל\" הוא בדרך כלל ממשיך בשפה שבה כותבים לו.",
     "Automatic (browser)": "אוטומטית (לפי הדפדפן)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "בחירת השפה של תפריטים, כפתורים והגדרות. הצ'אטים, הקבצים והשמות שלך נשארים כפי שהם.",
     "Could not load the interface language": "טעינת שפת הממשק נכשלה",
-    "Language": "שפה",
+    "Interface language": "שפת הממשק",
     "Languages": "שפות",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "שימוש ב־Agent Zero בשפה שלך, עם 42 תרגומים לבחירה."
   },

@@ -1123,10 +1123,12 @@ export default {
     "Yes": "ใช่"
   },
   "languages": {
+    "Agent language": "ภาษาของเอเจนต์",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "ขอให้เอเจนต์คุยกับคุณเป็นภาษานี้ หากเลือก \"ค่าเริ่มต้น\" เอเจนต์มักจะใช้ภาษาเดียวกับที่คุณพิมพ์",
     "Automatic (browser)": "อัตโนมัติ (เบราว์เซอร์)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "เลือกภาษาของเมนู ปุ่ม และการตั้งค่า แชท ไฟล์ และชื่อของคุณยังคงเดิม",
     "Could not load the interface language": "โหลดภาษาของอินเทอร์เฟซไม่ได้",
-    "Language": "ภาษา",
+    "Interface language": "ภาษาของอินเทอร์เฟซ",
     "Languages": "ภาษา",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "ใช้ Agent Zero ในภาษาของคุณเอง มีคำแปลให้เลือก 42 ภาษา"
   },

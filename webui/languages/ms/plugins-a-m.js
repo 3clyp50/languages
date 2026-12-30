@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Ya"
   },
   "languages": {
+    "Agent language": "Bahasa ejen",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Minta ejen bercakap dengan anda dalam bahasa ini. Dengan Lalai, ejen biasanya mengikut bahasa yang anda gunakan.",
     "Automatic (browser)": "Automatik (pelayar)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pilih bahasa menu, butang dan tetapan. Sembang, fail dan nama anda kekal seperti sedia ada.",
     "Could not load the interface language": "Tidak dapat memuatkan bahasa antara muka",
-    "Language": "Bahasa",
+    "Interface language": "Bahasa antara muka",
     "Languages": "Bahasa",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Gunakan Agent Zero dalam bahasa anda sendiri, dengan 42 terjemahan untuk dipilih."
   },

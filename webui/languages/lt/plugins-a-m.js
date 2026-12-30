@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Taip"
   },
   "languages": {
+    "Agent language": "Agento kalba",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Paprašykite agento kalbėtis su jumis šia kalba. Pasirinkus „Numatytasis“, jis paprastai laikosi kalbos, kuria rašote.",
     "Automatic (browser)": "Automatinė (naršyklės)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pasirinkite meniu, mygtukų ir nustatymų kalbą. Jūsų pokalbiai, failai ir pavadinimai lieka tokie, kokie yra.",
     "Could not load the interface language": "Nepavyko įkelti sąsajos kalbos",
-    "Language": "Kalba",
+    "Interface language": "Sąsajos kalba",
     "Languages": "Kalbos",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Naudokite Agent Zero savo kalba – galima rinktis iš 42 vertimų."
   },

@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Có"
   },
   "languages": {
+    "Agent language": "Ngôn ngữ của agent",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Yêu cầu agent trò chuyện với bạn bằng ngôn ngữ này. Với \"Mặc định\", agent thường dùng theo ngôn ngữ bạn viết.",
     "Automatic (browser)": "Tự động (trình duyệt)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Chọn ngôn ngữ cho menu, nút và cài đặt. Chat, tệp và tên của bạn giữ nguyên.",
     "Could not load the interface language": "Không thể tải ngôn ngữ giao diện",
-    "Language": "Ngôn ngữ",
+    "Interface language": "Ngôn ngữ giao diện",
     "Languages": "Ngôn ngữ",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Dùng Agent Zero bằng ngôn ngữ của bạn, với 42 bản dịch để chọn."
   },

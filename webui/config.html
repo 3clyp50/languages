@@ -11,21 +11,40 @@
 <body>
   <div x-data>
     <template x-if="config">
-      <div class="field">
-        <div class="field-label">
-          <div class="field-title">Language</div>
-          <div class="field-description">
-            Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.
+      <div>
+        <div class="field">
+          <div class="field-label">
+            <div class="field-title">Interface language</div>
+            <div class="field-description">
+              Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.
+            </div>
+          </div>
+          <div class="field-control">
+            <select x-model="config.language">
+              <option value="en" translate="no">English</option>
+              <option value="auto">Automatic (browser)</option>
+              <template x-for="language in languageChoices" :key="language.code">
+                <option :value="language.code" :selected="config.language === language.code" x-text="language.label"></option>
+              </template>
+            </select>
           </div>
         </div>
-        <div class="field-control">
-          <select x-model="config.language">
-            <option value="en" translate="no">English</option>
-            <option value="auto">Automatic (browser)</option>
-            <template x-for="language in languageChoices" :key="language.code">
-              <option :value="language.code" :selected="config.language === language.code" x-text="language.label"></option>
-            </template>
-          </select>
+        <div class="field">
+          <div class="field-label">
+            <div class="field-title">Agent language</div>
+            <div class="field-description">
+              Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.
+            </div>
+          </div>
+          <div class="field-control">
+            <select x-model="config.agent_language">
+              <option value="" :selected="!config.agent_language">Default</option>
+              <option translate="no">English</option>
+              <template x-for="{ label } in languageChoices" :key="label">
+                <option :value="label" :selected="config.agent_language === label" x-text="label"></option>
+              </template>
+            </select>
+          </div>
         </div>
       </div>
     </template>

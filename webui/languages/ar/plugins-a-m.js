@@ -1123,10 +1123,12 @@ export default {
     "Yes": "نعم"
   },
   "languages": {
+    "Agent language": "لغة الوكيل",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "اطلب من الوكيل أن يتحدث معك بهذه اللغة. مع الخيار «افتراضي» يتبع عادةً اللغة التي تكتب بها.",
     "Automatic (browser)": "تلقائي (المتصفح)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "اختر لغة القوائم والأزرار والإعدادات. تبقى محادثاتك وملفاتك وأسماؤك كما هي.",
     "Could not load the interface language": "تعذّر تحميل لغة الواجهة",
-    "Language": "اللغة",
+    "Interface language": "لغة الواجهة",
     "Languages": "اللغات",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "استخدم Agent Zero بلغتك، مع 42 ترجمة للاختيار من بينها."
   },

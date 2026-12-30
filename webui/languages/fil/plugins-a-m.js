@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Oo"
   },
   "languages": {
+    "Agent language": "Wika ng agent",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Hilingin sa agent na makipag-usap sa iyo sa wikang ito. Sa Default, karaniwang sinusunod nito ang wikang ginagamit mo.",
     "Automatic (browser)": "Awtomatiko (browser)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Piliin ang wika ng mga menu, button at settings. Mananatili ang mga chat, file at pangalan mo.",
     "Could not load the interface language": "Hindi na-load ang wika ng interface",
-    "Language": "Wika",
+    "Interface language": "Wika ng interface",
     "Languages": "Mga wika",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Gamitin ang Agent Zero sa sarili mong wika, na may 42 salin na mapagpipilian."
   },

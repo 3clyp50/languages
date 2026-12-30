@@ -1123,10 +1123,12 @@ export default {
     "Yes": "Evet"
   },
   "languages": {
+    "Agent language": "Ajan dili",
+    "Ask the agent to talk with you in this language. With Default, it usually follows the language you write in.": "Ajandan sizinle bu dilde konuşmasını isteyin. \"Varsayılan\" seçiliyken genellikle yazdığınız dili izler.",
     "Automatic (browser)": "Otomatik (tarayıcı)",
     "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Menülerin, düğmelerin ve ayarların dilini seçin. Sohbetleriniz, dosyalarınız ve adlar olduğu gibi kalır.",
     "Could not load the interface language": "Arayüz dili yüklenemedi",
-    "Language": "Dil",
+    "Interface language": "Arayüz dili",
     "Languages": "Diller",
     "Use Agent Zero in your own language, with 42 translations to choose from.": "Agent Zero'yu 42 çeviri arasından seçerek kendi dilinizde kullanın."
   },
