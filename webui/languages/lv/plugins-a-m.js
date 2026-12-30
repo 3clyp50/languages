@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Palīgmodelis",
     "Which model runs the security analysis.": "Kurš modelis veic drošības analīzi."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automātiski (pārlūks)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izvēlieties izvēļņu, pogu un iestatījumu valodu. Jūsu tērzēšanas, faili un nosaukumi paliek nemainīti.",
-    "Could not load the interface language": "Neizdevās ielādēt saskarnes valodu",
-    "Interface Language": "Saskarnes valoda",
-    "Language": "Valoda",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Lietojiet Agent Zero savā valodā — pieejami 42 tulkojumi."
-  },
   "_kokoro_tts": {
     "Add a voice": "Pievienot balsi",
     "Add a voice...": "Pievienot balsi...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Svars: {label}",
     "Weighted": "Svērts",
     "Yes": "Jā"
+  },
+  "languages": {
+    "Automatic (browser)": "Automātiski (pārlūks)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izvēlieties izvēļņu, pogu un iestatījumu valodu. Jūsu tērzēšanas, faili un nosaukumi paliek nemainīti.",
+    "Could not load the interface language": "Neizdevās ielādēt saskarnes valodu",
+    "Language": "Valoda",
+    "Languages": "Valodas",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Lietojiet Agent Zero savā valodā — pieejami 42 tulkojumi."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 automātiski apvienos līdzīgas atmiņas, izmantojot palīg-LLM. Laika gaitā uzlabo atmiņas kvalitāti, pievieno 2 palīg-LLM izsaukumus katrai atmiņai.",

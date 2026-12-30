@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Pomoćni model",
     "Which model runs the security analysis.": "Koji model radi bezbednosnu analizu."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automatski (pregledač)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izaberite jezik menija, dugmadi i podešavanja. Vaša ćaskanja, datoteke i nazivi ostaju kakvi jesu.",
-    "Could not load the interface language": "Učitavanje jezika interfejsa nije uspelo",
-    "Interface Language": "Jezik interfejsa",
-    "Language": "Jezik",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Koristite Agent Zero na svom jeziku, uz 42 dostupna prevoda."
-  },
   "_kokoro_tts": {
     "Add a voice": "Dodaj glas",
     "Add a voice...": "Dodaj glas...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Težina: {label}",
     "Weighted": "Ponderisano",
     "Yes": "Da"
+  },
+  "languages": {
+    "Automatic (browser)": "Automatski (pregledač)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Izaberite jezik menija, dugmadi i podešavanja. Vaša ćaskanja, datoteke i nazivi ostaju kakvi jesu.",
+    "Could not load the interface language": "Učitavanje jezika interfejsa nije uspelo",
+    "Language": "Jezik",
+    "Languages": "Jezici",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Koristite Agent Zero na svom jeziku, uz 42 dostupna prevoda."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 će pomoću pomoćnog LLM-a automatski objedinjavati slične uspomene. S vremenom poboljšava kvalitet memorije i dodaje 2 poziva pomoćnog LLM-a po uspomeni.",

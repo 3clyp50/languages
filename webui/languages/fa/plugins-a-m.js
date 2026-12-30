@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "مدل کمکی",
     "Which model runs the security analysis.": "مدلی که تحلیل امنیتی را اجرا می‌کند."
   },
-  "interface_language": {
-    "Automatic (browser)": "خودکار (مرورگر)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "زبان منوها، دکمه‌ها و تنظیمات را انتخاب کنید. گفتگوها، فایل‌ها و نام‌های شما همان‌طور که هستند می‌مانند.",
-    "Could not load the interface language": "بارگذاری زبان رابط کاربری ممکن نشد",
-    "Interface Language": "زبان رابط کاربری",
-    "Language": "زبان",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "از Agent Zero به زبان خودتان استفاده کنید، با 42 ترجمه برای انتخاب."
-  },
   "_kokoro_tts": {
     "Add a voice": "افزودن صدا",
     "Add a voice...": "افزودن صدا...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "وزن {label}",
     "Weighted": "وزن‌دار",
     "Yes": "بله"
+  },
+  "languages": {
+    "Automatic (browser)": "خودکار (مرورگر)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "زبان منوها، دکمه‌ها و تنظیمات را انتخاب کنید. گفتگوها، فایل‌ها و نام‌های شما همان‌طور که هستند می‌مانند.",
+    "Could not load the interface language": "بارگذاری زبان رابط کاربری ممکن نشد",
+    "Language": "زبان",
+    "Languages": "زبان‌ها",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "از Agent Zero به زبان خودتان استفاده کنید، با 42 ترجمه برای انتخاب."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 حافظه‌های مشابه را خودکار با LLM کمکی ادغام می‌کند. کیفیت حافظه را به‌مرور بهبود می‌دهد و برای هر حافظه 2 فراخوانی LLM کمکی اضافه می‌کند.",

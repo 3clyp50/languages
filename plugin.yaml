@@ -1,7 +1,7 @@
-name: interface_language
-title: Interface Language
+name: languages
+title: Languages
 description: Use Agent Zero in your own language, with 42 translations to choose from.
-version: 1.0.0
+version: 1.0.1
 a0_version: ">=3.2"
 settings_sections:
   - agent

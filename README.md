@@ -1,4 +1,4 @@
-# Interface Language
+# Languages
 
 Use Agent Zero in your own language. Choose from 42 translations, or add another one.
 
@@ -10,7 +10,7 @@ It needs Agent Zero 3.2 or later.
 
 Agent Zero stays in English until you pick another language.
 
-1. Open **Settings → Agent** and find **Interface Language** in the plugin list.
+1. Open **Settings → Agent** and find **Languages** in the plugin list.
 2. Choose a language, or **Automatic (browser)** to follow your browser.
 3. Select **Save**. The interface changes right away, with no reload.
 

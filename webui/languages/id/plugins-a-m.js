@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Model utilitas",
     "Which model runs the security analysis.": "Model yang menjalankan analisis keamanan."
   },
-  "interface_language": {
-    "Automatic (browser)": "Otomatis (browser)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pilih bahasa menu, tombol, dan pengaturan. Chat, file, dan nama Anda tetap apa adanya.",
-    "Could not load the interface language": "Tidak dapat memuat bahasa antarmuka",
-    "Interface Language": "Bahasa Antarmuka",
-    "Language": "Bahasa",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gunakan Agent Zero dalam bahasa Anda, dengan 42 terjemahan untuk dipilih."
-  },
   "_kokoro_tts": {
     "Add a voice": "Tambah suara",
     "Add a voice...": "Tambah suara...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Bobot untuk {label}",
     "Weighted": "Berbobot",
     "Yes": "Ya"
+  },
+  "languages": {
+    "Automatic (browser)": "Otomatis (browser)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pilih bahasa menu, tombol, dan pengaturan. Chat, file, dan nama Anda tetap apa adanya.",
+    "Could not load the interface language": "Tidak dapat memuat bahasa antarmuka",
+    "Language": "Bahasa",
+    "Languages": "Bahasa",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gunakan Agent Zero dalam bahasa Anda, dengan 42 terjemahan untuk dipilih."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 akan otomatis menggabungkan memori serupa memakai LLM utilitas. Meningkatkan kualitas memori seiring waktu, menambah 2 panggilan LLM utilitas per memori.",

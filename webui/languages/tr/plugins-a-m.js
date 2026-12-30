@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Yardımcı model",
     "Which model runs the security analysis.": "Güvenlik analizini hangi modelin yapacağı."
   },
-  "interface_language": {
-    "Automatic (browser)": "Otomatik (tarayıcı)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Menülerin, düğmelerin ve ayarların dilini seçin. Sohbetleriniz, dosyalarınız ve adlar olduğu gibi kalır.",
-    "Could not load the interface language": "Arayüz dili yüklenemedi",
-    "Interface Language": "Arayüz dili",
-    "Language": "Dil",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Agent Zero'yu 42 çeviri arasından seçerek kendi dilinizde kullanın."
-  },
   "_kokoro_tts": {
     "Add a voice": "Ses ekle",
     "Add a voice...": "Ses ekle...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Ağırlık: {label}",
     "Weighted": "Ağırlıklı",
     "Yes": "Evet"
+  },
+  "languages": {
+    "Automatic (browser)": "Otomatik (tarayıcı)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Menülerin, düğmelerin ve ayarların dilini seçin. Sohbetleriniz, dosyalarınız ve adlar olduğu gibi kalır.",
+    "Could not load the interface language": "Arayüz dili yüklenemedi",
+    "Language": "Dil",
+    "Languages": "Diller",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Agent Zero'yu 42 çeviri arasından seçerek kendi dilinizde kullanın."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 benzer bellek kayıtlarını Yardımcı LLM ile otomatik olarak birleştirir. Zamanla bellek kalitesini artırır, kayıt başına 2 yardımcı LLM çağrısı ekler.",

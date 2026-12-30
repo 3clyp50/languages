@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "辅助模型",
     "Which model runs the security analysis.": "选择运行安全分析的模型。"
   },
-  "interface_language": {
-    "Automatic (browser)": "自动（跟随浏览器）",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "选择菜单、按钮和设置的语言。你的对话、文件和名称保持不变。",
-    "Could not load the interface language": "无法加载界面语言",
-    "Interface Language": "界面语言",
-    "Language": "语言",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "以你自己的语言使用 Agent Zero，有 42 种翻译可供选择。"
-  },
   "_kokoro_tts": {
     "Add a voice": "添加音色",
     "Add a voice...": "添加音色...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "{label} 的权重",
     "Weighted": "加权",
     "Yes": "是"
+  },
+  "languages": {
+    "Automatic (browser)": "自动（跟随浏览器）",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "选择菜单、按钮和设置的语言。你的对话、文件和名称保持不变。",
+    "Could not load the interface language": "无法加载界面语言",
+    "Language": "语言",
+    "Languages": "语言",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "以你自己的语言使用 Agent Zero，有 42 种翻译可供选择。"
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 会使用辅助 LLM 自动合并相似的记忆。随着时间推移可提升记忆质量，每条记忆会增加 2 次辅助 LLM 调用。",

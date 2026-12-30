@@ -3,7 +3,7 @@ import { toastFrontendError } from "/components/notifications/notification-store
 import { store as settings } from "/components/settings/settings-store.js";
 import { FILES, RTL, SOURCE, lookup, resolveLanguage } from "./lookup.js";
 
-const PLUGIN = "interface_language";
+const PLUGIN = "languages";
 const ATTRS = ["title", "placeholder", "aria-label", "data-bs-original-title"];
 const SKIP = [
   "script, style, code, pre, textarea, svg, x-icon, [contenteditable], [translate=no]",
@@ -30,7 +30,7 @@ async function setLanguage(setting) {
     dictionaries = Object.assign({}, ...parts.map((part) => part.default));
   } catch (error) {
     console.error(error);
-    return toastFrontendError("Could not load the interface language", "Interface Language");
+    return toastFrontendError("Could not load the interface language", "Languages");
   }
   language = document.documentElement.lang = next;
   document.documentElement.dir = RTL.includes(next) ? "rtl" : "ltr";

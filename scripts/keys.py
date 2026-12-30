@@ -125,7 +125,7 @@ def source_files(root: Path, ns: str) -> list[Path]:
             for suffix in ("html", "js")
             for path in (base / folder).glob(f"**/*.{suffix}")
         ]
-    return [path for path in paths if not {"vendor", "languages"} & set(path.parts)] + [
+    return [path for path in paths if not {"vendor", "languages"} & set(path.relative_to(base).parts)] + [
         *base.glob("extensions/python/banners/*.py"),
         *base.glob("plugin.yaml"),
     ]

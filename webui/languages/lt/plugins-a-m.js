@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Pagalbinis modelis",
     "Which model runs the security analysis.": "Kuris modelis atlieka saugos analizę."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automatinė (naršyklės)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pasirinkite meniu, mygtukų ir nustatymų kalbą. Jūsų pokalbiai, failai ir pavadinimai lieka tokie, kokie yra.",
-    "Could not load the interface language": "Nepavyko įkelti sąsajos kalbos",
-    "Interface Language": "Sąsajos kalba",
-    "Language": "Kalba",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Naudokite Agent Zero savo kalba – galima rinktis iš 42 vertimų."
-  },
   "_kokoro_tts": {
     "Add a voice": "Pridėti balsą",
     "Add a voice...": "Pridėti balsą...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "{label} svoris",
     "Weighted": "Su svoriais",
     "Yes": "Taip"
+  },
+  "languages": {
+    "Automatic (browser)": "Automatinė (naršyklės)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Pasirinkite meniu, mygtukų ir nustatymų kalbą. Jūsų pokalbiai, failai ir pavadinimai lieka tokie, kokie yra.",
+    "Could not load the interface language": "Nepavyko įkelti sąsajos kalbos",
+    "Language": "Kalba",
+    "Languages": "Kalbos",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Naudokite Agent Zero savo kalba – galima rinktis iš 42 vertimų."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 automatiškai sujungs panašius prisiminimus pagalbiniu LLM. Ilgainiui pagerina atminties kokybę, kiekvienam prisiminimui prideda 2 pagalbinio LLM iškvietimus.",

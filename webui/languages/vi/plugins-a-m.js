@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Mô hình tiện ích",
     "Which model runs the security analysis.": "Mô hình nào chạy phân tích bảo mật."
   },
-  "interface_language": {
-    "Automatic (browser)": "Tự động (trình duyệt)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Chọn ngôn ngữ cho menu, nút và cài đặt. Chat, tệp và tên của bạn giữ nguyên.",
-    "Could not load the interface language": "Không thể tải ngôn ngữ giao diện",
-    "Interface Language": "Ngôn ngữ giao diện",
-    "Language": "Ngôn ngữ",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Dùng Agent Zero bằng ngôn ngữ của bạn, với 42 bản dịch để chọn."
-  },
   "_kokoro_tts": {
     "Add a voice": "Thêm giọng đọc",
     "Add a voice...": "Thêm giọng đọc...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Trọng số cho {label}",
     "Weighted": "Có trọng số",
     "Yes": "Có"
+  },
+  "languages": {
+    "Automatic (browser)": "Tự động (trình duyệt)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Chọn ngôn ngữ cho menu, nút và cài đặt. Chat, tệp và tên của bạn giữ nguyên.",
+    "Could not load the interface language": "Không thể tải ngôn ngữ giao diện",
+    "Language": "Ngôn ngữ",
+    "Languages": "Ngôn ngữ",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Dùng Agent Zero bằng ngôn ngữ của bạn, với 42 bản dịch để chọn."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 sẽ tự hợp nhất các ký ức tương tự bằng LLM tiện ích. Cải thiện chất lượng bộ nhớ theo thời gian, thêm 2 lời gọi LLM tiện ích mỗi ký ức.",

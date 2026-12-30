@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "ユーティリティモデル",
     "Which model runs the security analysis.": "セキュリティ解析を実行するモデルです。"
   },
-  "interface_language": {
-    "Automatic (browser)": "自動 (ブラウザー)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "メニュー、ボタン、設定の言語を選びます。チャット、ファイル、名前はそのままです。",
-    "Could not load the interface language": "表示言語を読み込めませんでした",
-    "Interface Language": "表示言語",
-    "Language": "言語",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "42 の翻訳から選んで、お好きな言語で Agent Zero を使えます。"
-  },
   "_kokoro_tts": {
     "Add a voice": "音声を追加",
     "Add a voice...": "音声を追加...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "{label} の重み",
     "Weighted": "加重",
     "Yes": "はい"
+  },
+  "languages": {
+    "Automatic (browser)": "自動 (ブラウザー)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "メニュー、ボタン、設定の言語を選びます。チャット、ファイル、名前はそのままです。",
+    "Could not load the interface language": "表示言語を読み込めませんでした",
+    "Language": "言語",
+    "Languages": "言語",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "42 の翻訳から選んで、お好きな言語で Agent Zero を使えます。"
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 はユーティリティ LLM を使って類似した記憶を自動的に統合します。記憶の質が徐々に向上しますが、記憶 1 件あたりユーティリティ LLM の呼び出しが 2 回増えます。",

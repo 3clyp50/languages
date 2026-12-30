@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Служебная модель",
     "Which model runs the security analysis.": "Какая модель выполняет анализ безопасности."
   },
-  "interface_language": {
-    "Automatic (browser)": "Автоматически (браузер)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Выберите язык меню, кнопок и настроек. Ваши чаты, файлы и имена остаются без изменений.",
-    "Could not load the interface language": "Не удалось загрузить язык интерфейса",
-    "Interface Language": "Язык интерфейса",
-    "Language": "Язык",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Пользуйтесь Agent Zero на своем языке: доступно 42 перевода."
-  },
   "_kokoro_tts": {
     "Add a voice": "Добавить голос",
     "Add a voice...": "Добавить голос...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Вес для {label}",
     "Weighted": "С весами",
     "Yes": "Да"
+  },
+  "languages": {
+    "Automatic (browser)": "Автоматически (браузер)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Выберите язык меню, кнопок и настроек. Ваши чаты, файлы и имена остаются без изменений.",
+    "Could not load the interface language": "Не удалось загрузить язык интерфейса",
+    "Language": "Язык",
+    "Languages": "Языки",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Пользуйтесь Agent Zero на своем языке: доступно 42 перевода."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 будет автоматически объединять похожие воспоминания с помощью служебной LLM. Со временем повышает качество памяти, добавляет 2 вызова служебной LLM на воспоминание.",

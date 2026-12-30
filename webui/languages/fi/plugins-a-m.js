@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Apumalli",
     "Which model runs the security analysis.": "Mikä malli suorittaa turva-analyysin."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automaattinen (selain)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Valitse valikoiden, painikkeiden ja asetusten kieli. Keskustelusi, tiedostosi ja nimet pysyvät ennallaan.",
-    "Could not load the interface language": "Käyttöliittymän kieltä ei voitu ladata",
-    "Interface Language": "Käyttöliittymän kieli",
-    "Language": "Kieli",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Käytä Agent Zeroa omalla kielelläsi, valittavana 42 käännöstä."
-  },
   "_kokoro_tts": {
     "Add a voice": "Lisää ääni",
     "Add a voice...": "Lisää ääni...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Paino: {label}",
     "Weighted": "Painotettu",
     "Yes": "Kyllä"
+  },
+  "languages": {
+    "Automatic (browser)": "Automaattinen (selain)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Valitse valikoiden, painikkeiden ja asetusten kieli. Keskustelusi, tiedostosi ja nimet pysyvät ennallaan.",
+    "Could not load the interface language": "Käyttöliittymän kieltä ei voitu ladata",
+    "Language": "Kieli",
+    "Languages": "Kielet",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Käytä Agent Zeroa omalla kielelläsi, valittavana 42 käännöstä."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 yhdistää samankaltaiset muistot automaattisesti apu-LLM:llä. Parantaa muistin laatua ajan mittaan, lisää 2 apu-LLM-kutsua muistoa kohti.",

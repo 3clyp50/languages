@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Pomocný model",
     "Which model runs the security analysis.": "Ktorý model vykonáva bezpečnostnú analýzu."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automaticky (podľa prehliadača)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Vyberte jazyk ponúk, tlačidiel a nastavení. Vaše chaty, súbory a názvy zostanú tak, ako sú.",
-    "Could not load the interface language": "Jazyk rozhrania sa nepodarilo načítať",
-    "Interface Language": "Jazyk rozhrania",
-    "Language": "Jazyk",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Používajte Agent Zero vo vlastnom jazyku, na výber je 42 prekladov."
-  },
   "_kokoro_tts": {
     "Add a voice": "Pridať hlas",
     "Add a voice...": "Pridať hlas...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Váha pre {label}",
     "Weighted": "Vážené",
     "Yes": "Áno"
+  },
+  "languages": {
+    "Automatic (browser)": "Automaticky (podľa prehliadača)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Vyberte jazyk ponúk, tlačidiel a nastavení. Vaše chaty, súbory a názvy zostanú tak, ako sú.",
+    "Could not load the interface language": "Jazyk rozhrania sa nepodarilo načítať",
+    "Language": "Jazyk",
+    "Languages": "Jazyky",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Používajte Agent Zero vo vlastnom jazyku, na výber je 42 prekladov."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 bude podobné spomienky automaticky zlučovať pomocou pomocného LLM. Časom zlepšuje kvalitu pamäte, pridáva 2 volania pomocného LLM na každú spomienku.",

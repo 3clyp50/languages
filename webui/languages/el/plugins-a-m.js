@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Βοηθητικό μοντέλο",
     "Which model runs the security analysis.": "Ποιο μοντέλο εκτελεί την ανάλυση ασφαλείας."
   },
-  "interface_language": {
-    "Automatic (browser)": "Αυτόματα (πρόγραμμα περιήγησης)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Επιλέξτε τη γλώσσα των μενού, των κουμπιών και των ρυθμίσεων. Οι συνομιλίες, τα αρχεία και τα ονόματά σας μένουν ως έχουν.",
-    "Could not load the interface language": "Δεν ήταν δυνατή η φόρτωση της γλώσσας διεπαφής",
-    "Interface Language": "Γλώσσα διεπαφής",
-    "Language": "Γλώσσα",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Χρησιμοποιήστε το Agent Zero στη δική σας γλώσσα, με 42 διαθέσιμες μεταφράσεις."
-  },
   "_kokoro_tts": {
     "Add a voice": "Προσθήκη φωνής",
     "Add a voice...": "Προσθήκη φωνής...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Βάρος για {label}",
     "Weighted": "Σταθμισμένη",
     "Yes": "Ναι"
+  },
+  "languages": {
+    "Automatic (browser)": "Αυτόματα (πρόγραμμα περιήγησης)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Επιλέξτε τη γλώσσα των μενού, των κουμπιών και των ρυθμίσεων. Οι συνομιλίες, τα αρχεία και τα ονόματά σας μένουν ως έχουν.",
+    "Could not load the interface language": "Δεν ήταν δυνατή η φόρτωση της γλώσσας διεπαφής",
+    "Language": "Γλώσσα",
+    "Languages": "Γλώσσες",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Χρησιμοποιήστε το Agent Zero στη δική σας γλώσσα, με 42 διαθέσιμες μεταφράσεις."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "Το A0 θα συγχωνεύει αυτόματα παρόμοιες αναμνήσεις με το βοηθητικό LLM. Βελτιώνει την ποιότητα της μνήμης με τον χρόνο και προσθέτει 2 κλήσεις βοηθητικού LLM ανά ανάμνηση.",

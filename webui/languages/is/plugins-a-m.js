@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Hjálparlíkan",
     "Which model runs the security analysis.": "Hvaða líkan keyrir öryggisgreininguna."
   },
-  "interface_language": {
-    "Automatic (browser)": "Sjálfvirkt (vafri)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Veldu tungumál valmynda, hnappa og stillinga. Spjöllin, skrárnar og nöfnin þín haldast eins og þau eru.",
-    "Could not load the interface language": "Ekki tókst að hlaða tungumáli viðmótsins",
-    "Interface Language": "Tungumál viðmóts",
-    "Language": "Tungumál",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Notaðu Agent Zero á þínu tungumáli, með 42 þýðingum til að velja úr."
-  },
   "_kokoro_tts": {
     "Add a voice": "Bæta við rödd",
     "Add a voice...": "Bæta við rödd...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Vægi: {label}",
     "Weighted": "Vegið",
     "Yes": "Já"
+  },
+  "languages": {
+    "Automatic (browser)": "Sjálfvirkt (vafri)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Veldu tungumál valmynda, hnappa og stillinga. Spjöllin, skrárnar og nöfnin þín haldast eins og þau eru.",
+    "Could not load the interface language": "Ekki tókst að hlaða tungumáli viðmótsins",
+    "Language": "Tungumál",
+    "Languages": "Tungumál",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Notaðu Agent Zero á þínu tungumáli, með 42 þýðingum til að velja úr."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 sameinar sjálfkrafa svipaðar minningar með hjálpar-LLM. Bætir gæði minnis með tímanum og bætir við 2 hjálpar-LLM-köllum fyrir hverja minningu.",

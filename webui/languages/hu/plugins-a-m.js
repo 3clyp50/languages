@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Segédmodell",
     "Which model runs the security analysis.": "Melyik modell futtatja a biztonsági elemzést."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automatikus (böngésző)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Válassza ki a menük, gombok és beállítások nyelvét. A csevegései, fájljai és nevei változatlanok maradnak.",
-    "Could not load the interface language": "Nem sikerült betölteni a felület nyelvét",
-    "Interface Language": "Felület nyelve",
-    "Language": "Nyelv",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Használja az Agent Zero alkalmazást saját nyelvén, 42 fordítás közül választva."
-  },
   "_kokoro_tts": {
     "Add a voice": "Hang hozzáadása",
     "Add a voice...": "Hang hozzáadása...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Súly: {label}",
     "Weighted": "Súlyozott",
     "Yes": "Igen"
+  },
+  "languages": {
+    "Automatic (browser)": "Automatikus (böngésző)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Válassza ki a menük, gombok és beállítások nyelvét. A csevegései, fájljai és nevei változatlanok maradnak.",
+    "Could not load the interface language": "Nem sikerült betölteni a felület nyelvét",
+    "Language": "Nyelv",
+    "Languages": "Nyelvek",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Használja az Agent Zero alkalmazást saját nyelvén, 42 fordítás közül választva."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "Az A0 a segéd-LLM segítségével automatikusan összevonja a hasonló emlékeket. Idővel javítja a memória minőségét, emlékenként 2 segéd-LLM-hívással jár.",

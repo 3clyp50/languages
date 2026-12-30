@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Model d'utilitat",
     "Which model runs the security analysis.": "Quin model fa l'anàlisi de seguretat."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automàtic (navegador)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Trieu l'idioma dels menús, botons i paràmetres. Els xats, fitxers i noms es mantenen igual.",
-    "Could not load the interface language": "No s'ha pogut carregar l'idioma de la interfície",
-    "Interface Language": "Idioma de la interfície",
-    "Language": "Idioma",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Feu servir Agent Zero en el vostre idioma, amb 42 traduccions per triar."
-  },
   "_kokoro_tts": {
     "Add a voice": "Afegeix una veu",
     "Add a voice...": "Afegeix una veu...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Pes de {label}",
     "Weighted": "Ponderat",
     "Yes": "Sí"
+  },
+  "languages": {
+    "Automatic (browser)": "Automàtic (navegador)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Trieu l'idioma dels menús, botons i paràmetres. Els xats, fitxers i noms es mantenen igual.",
+    "Could not load the interface language": "No s'ha pogut carregar l'idioma de la interfície",
+    "Language": "Idioma",
+    "Languages": "Idiomes",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Feu servir Agent Zero en el vostre idioma, amb 42 traduccions per triar."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 consolidarà automàticament els records similars amb l'LLM d'utilitat. Millora la qualitat de la memòria amb el temps i afegeix 2 crides a l'LLM d'utilitat per record.",

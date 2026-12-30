@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "โมเดลอรรถประโยชน์",
     "Which model runs the security analysis.": "โมเดลใดรันการวิเคราะห์ความปลอดภัย"
   },
-  "interface_language": {
-    "Automatic (browser)": "อัตโนมัติ (เบราว์เซอร์)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "เลือกภาษาของเมนู ปุ่ม และการตั้งค่า แชท ไฟล์ และชื่อของคุณยังคงเดิม",
-    "Could not load the interface language": "โหลดภาษาของอินเทอร์เฟซไม่ได้",
-    "Interface Language": "ภาษาของอินเทอร์เฟซ",
-    "Language": "ภาษา",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "ใช้ Agent Zero ในภาษาของคุณเอง มีคำแปลให้เลือก 42 ภาษา"
-  },
   "_kokoro_tts": {
     "Add a voice": "เพิ่มเสียง",
     "Add a voice...": "เพิ่มเสียง...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "น้ำหนักของ {label}",
     "Weighted": "ถ่วงน้ำหนัก",
     "Yes": "ใช่"
+  },
+  "languages": {
+    "Automatic (browser)": "อัตโนมัติ (เบราว์เซอร์)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "เลือกภาษาของเมนู ปุ่ม และการตั้งค่า แชท ไฟล์ และชื่อของคุณยังคงเดิม",
+    "Could not load the interface language": "โหลดภาษาของอินเทอร์เฟซไม่ได้",
+    "Language": "ภาษา",
+    "Languages": "ภาษา",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "ใช้ Agent Zero ในภาษาของคุณเอง มีคำแปลให้เลือก 42 ภาษา"
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 จะรวมความทรงจำที่คล้ายกันโดยอัตโนมัติด้วย LLM อรรถประโยชน์ ช่วยให้คุณภาพความทรงจำดีขึ้นเมื่อเวลาผ่านไป เพิ่มการเรียก LLM อรรถประโยชน์ 2 ครั้งต่อความทรงจำ",

@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Hulpmodel",
     "Which model runs the security analysis.": "Welk model de beveiligingsanalyse uitvoert."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automatisch (browser)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Kies de taal van menu's, knoppen en instellingen. Je chats, bestanden en namen blijven zoals ze zijn.",
-    "Could not load the interface language": "Interfacetaal laden mislukt",
-    "Interface Language": "Interfacetaal",
-    "Language": "Taal",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gebruik Agent Zero in je eigen taal, met keuze uit 42 vertalingen."
-  },
   "_kokoro_tts": {
     "Add a voice": "Stem toevoegen",
     "Add a voice...": "Stem toevoegen...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Gewicht voor {label}",
     "Weighted": "Gewogen",
     "Yes": "Ja"
+  },
+  "languages": {
+    "Automatic (browser)": "Automatisch (browser)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Kies de taal van menu's, knoppen en instellingen. Je chats, bestanden en namen blijven zoals ze zijn.",
+    "Could not load the interface language": "Interfacetaal laden mislukt",
+    "Language": "Taal",
+    "Languages": "Talen",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gebruik Agent Zero in je eigen taal, met keuze uit 42 vertalingen."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 voegt vergelijkbare herinneringen automatisch samen met het hulp-LLM. Verbetert op termijn de kwaliteit van het geheugen en voegt 2 aanroepen van het hulp-LLM per herinnering toe.",

@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Modelo utilitário",
     "Which model runs the security analysis.": "Que modelo executa a análise de segurança."
   },
-  "interface_language": {
-    "Automatic (browser)": "Automático (navegador)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Escolha o idioma dos menus, botões e definições. As conversas, ficheiros e nomes mantêm-se como estão.",
-    "Could not load the interface language": "Não foi possível carregar o idioma da interface",
-    "Interface Language": "Idioma da interface",
-    "Language": "Idioma",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Use o Agent Zero no seu idioma, com 42 traduções à escolha."
-  },
   "_kokoro_tts": {
     "Add a voice": "Adicionar uma voz",
     "Add a voice...": "Adicionar uma voz...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Peso de {label}",
     "Weighted": "Ponderado",
     "Yes": "Sim"
+  },
+  "languages": {
+    "Automatic (browser)": "Automático (navegador)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Escolha o idioma dos menus, botões e definições. As conversas, ficheiros e nomes mantêm-se como estão.",
+    "Could not load the interface language": "Não foi possível carregar o idioma da interface",
+    "Language": "Idioma",
+    "Languages": "Idiomas",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Use o Agent Zero no seu idioma, com 42 traduções à escolha."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "O A0 consolida automaticamente memórias semelhantes com o LLM utilitário. Melhora a qualidade da memória ao longo do tempo e acrescenta 2 chamadas ao LLM utilitário por memória.",

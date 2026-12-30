@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "Utility model",
     "Which model runs the security analysis.": "Aling model ang magpapatakbo ng security analysis."
   },
-  "interface_language": {
-    "Automatic (browser)": "Awtomatiko (browser)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Piliin ang wika ng mga menu, button at settings. Mananatili ang mga chat, file at pangalan mo.",
-    "Could not load the interface language": "Hindi na-load ang wika ng interface",
-    "Interface Language": "Wika ng Interface",
-    "Language": "Wika",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gamitin ang Agent Zero sa sarili mong wika, na may 42 salin na mapagpipilian."
-  },
   "_kokoro_tts": {
     "Add a voice": "Magdagdag ng boses",
     "Add a voice...": "Magdagdag ng boses...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "Weight ng {label}",
     "Weighted": "May weight",
     "Yes": "Oo"
+  },
+  "languages": {
+    "Automatic (browser)": "Awtomatiko (browser)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "Piliin ang wika ng mga menu, button at settings. Mananatili ang mga chat, file at pangalan mo.",
+    "Could not load the interface language": "Hindi na-load ang wika ng interface",
+    "Language": "Wika",
+    "Languages": "Mga wika",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "Gamitin ang Agent Zero sa sarili mong wika, na may 42 salin na mapagpipilian."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "Awtomatikong pagsasamahin ng A0 ang magkakatulad na memory gamit ang utility LLM. Pinahuhusay ang kalidad ng memory sa paglipas ng panahon, nagdadagdag ng 2 utility LLM call bawat memory.",

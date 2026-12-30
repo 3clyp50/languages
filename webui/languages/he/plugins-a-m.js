@@ -1081,14 +1081,6 @@ export default {
     "Utility model": "מודל העזר",
     "Which model runs the security analysis.": "המודל שמריץ את ניתוח האבטחה."
   },
-  "interface_language": {
-    "Automatic (browser)": "אוטומטית (לפי הדפדפן)",
-    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "בחירת השפה של תפריטים, כפתורים והגדרות. הצ'אטים, הקבצים והשמות שלך נשארים כפי שהם.",
-    "Could not load the interface language": "טעינת שפת הממשק נכשלה",
-    "Interface Language": "שפת הממשק",
-    "Language": "שפה",
-    "Use Agent Zero in your own language, with 42 translations to choose from.": "שימוש ב־Agent Zero בשפה שלך, עם 42 תרגומים לבחירה."
-  },
   "_kokoro_tts": {
     "Add a voice": "הוספת קול",
     "Add a voice...": "הוספת קול...",
@@ -1129,6 +1121,14 @@ export default {
     "Weight for {label}": "המשקל של {label}",
     "Weighted": "משוקלל",
     "Yes": "כן"
+  },
+  "languages": {
+    "Automatic (browser)": "אוטומטית (לפי הדפדפן)",
+    "Choose the language of menus, buttons and settings. Your chats, files and names stay as they are.": "בחירת השפה של תפריטים, כפתורים והגדרות. הצ'אטים, הקבצים והשמות שלך נשארים כפי שהם.",
+    "Could not load the interface language": "טעינת שפת הממשק נכשלה",
+    "Language": "שפה",
+    "Languages": "שפות",
+    "Use Agent Zero in your own language, with 42 translations to choose from.": "שימוש ב־Agent Zero בשפה שלך, עם 42 תרגומים לבחירה."
   },
   "_memory": {
     "A0 will automatically consolidate similar memories using utility LLM. Improves memory quality over time, adds 2 utility LLM calls per memory.": "A0 ימזג אוטומטית זיכרונות דומים בעזרת LLM עזר. משפר את איכות הזיכרון לאורך זמן, ומוסיף 2 קריאות ל־LLM עזר לכל זיכרון.",
